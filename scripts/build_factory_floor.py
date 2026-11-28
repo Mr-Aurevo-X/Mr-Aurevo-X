@@ -129,14 +129,14 @@ def factory_svg() -> str:
   </g>
 
   <text x="302" y="388" fill="{MUTED}" font-family="Consolas, monospace" font-size="11">rule: if it ships, AI wrote it -- Mr-Aurevo-X signed it off</text>
-  <text x="302" y="404" fill="{MUTED}" font-family="Consolas, monospace" font-size="11">SoT: Dev Central Tree | Hub-* + SoftTunes + GameChangelog public</text>
+  <text x="302" y="404" fill="{MUTED}" font-family="Consolas, monospace" font-size="11">SoT: Dev Central Tree | Hub-* + SoftTunes + GameChangelog + Dashboard public</text>
 
   <!-- RIGHT: ship channel + connect -->
   <rect x="818" y="72" width="258" height="340" rx="8" fill="{DEEP}" stroke="{CYAN}" stroke-width="1.5"/>
   <text x="834" y="96" fill="{CYAN}" font-family="Consolas, monospace" font-size="13">SHIP -- PER REPO</text>
   <text x="834" y="122" fill="{SOFT_C}" font-family="Consolas, monospace" font-size="12">Hub-* Releases</text>
   <text x="834" y="144" fill="{CYAN}" font-family="Consolas, monospace" font-size="11">Launch-Hub-*.zip each remote</text>
-  <text x="834" y="166" fill="{MUTED}" font-family="Consolas, monospace" font-size="11">SoftTunes.zip | GameChangelog.zip</text>
+  <text x="834" y="166" fill="{MUTED}" font-family="Consolas, monospace" font-size="11">SoftTunes | GameChangelog | Dashboard.zip</text>
   <text x="834" y="186" fill="{MUTED}" font-family="Consolas, monospace" font-size="11">no central installer</text>
   <circle cx="1000" cy="130" r="5" fill="{CYAN}">
     <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
