@@ -2,132 +2,130 @@
 
 # `>_ mr-aurevo-x@workshop:~`
 
-<a href="https://mr-aurevo-x.github.io"><img src="https://img.shields.io/badge/catalogue-mr--aurevo--x.github.io-050807?style=for-the-badge&labelColor=00f0ff&color=071410" alt="Catalogue"/></a>
-<a href="https://github.com/Mr-Aurevo-X#user-content-windows"><img src="https://img.shields.io/badge/WINDOWS-PC_Command-050807?style=for-the-badge&labelColor=39ff14&color=071410&logo=windows&logoColor=050807" alt="Windows"/></a>
-<a href="https://github.com/Mr-Aurevo-X#user-content-linux"><img src="https://img.shields.io/badge/Linux-Command-050807?style=for-the-badge&labelColor=00f0ff&color=071410&logo=linux&logoColor=050807" alt="Linux Command"/></a>
-<a href="https://github.com/Mr-Aurevo-X#user-content-support"><img src="https://img.shields.io/badge/Crypto-dons_·_tips-050807?style=for-the-badge&labelColor=f7931a&color=071410&logo=bitcoin&logoColor=f7931a" alt="Crypto donations"/></a>
+<a href="https://mr-aurevo-x.github.io"><img src="https://img.shields.io/badge/Catalogue-0e7490?style=for-the-badge&logo=githubpages&logoColor=white" alt="Catalogue"/></a>
+<a href="https://github.com/Mr-Aurevo-X#user-content-windows"><img src="https://img.shields.io/badge/Windows-0e7490?style=for-the-badge" alt="Windows"/></a>
+<a href="https://github.com/Mr-Aurevo-X#user-content-linux"><img src="https://img.shields.io/badge/Linux-0e7490?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/></a>
+<a href="https://github.com/Mr-Aurevo-X#user-content-support"><img src="https://img.shields.io/badge/Donate-f7931a?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Crypto donations"/></a>
 
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-🇫🇷 **FR** — Atelier d’outils locaux. Cursor construit. Mr-Aurevo-X teste et valide.  
-Gratuit · autant local que possible · sans compte.
-
-</td>
 <td width="50%" valign="top">
 
 🇬🇧 **EN** — Local-first tools workshop. Cursor builds. Mr-Aurevo-X QAs and signs off.  
 Free · as local as possible · no account.
 
 </td>
-</tr>
-</table>
-
----
-
-<h2 id="windows">🪟 Windows</h2>
-
-<table>
-<tr>
 <td width="50%" valign="top">
 
-### 🖥️ PC Command — c’est quoi
-
-**PC Command**, c’est **4 hubs** (pas un seul .exe fourre-tout).  
-Chaque hub = une fenêtre admin, modules du même thème, zip portable `Launch-Hub-*.zip`, UAC.  
-**Autant local que possible** : pas de compte, pas de télémétrie ; la vérif de version GitHub est optionnelle / désactivable.
-
-**Public** · PolyForm Noncommercial 1.0.0 · **v2.0.3**  
-SmartScreen possible : binaires **non signés**.
-
-</td>
-<td width="50%" valign="top">
-
-### 🖥️ PC Command — what it is
-
-**PC Command** is **4 hubs** (not one kitchen-sink .exe).  
-Each hub = one admin window, same-theme modules, portable zip `Launch-Hub-*.zip`, UAC.  
-**As local as possible**: no account, no telemetry; GitHub version check is optional / can be turned off.
-
-**Public** · PolyForm Noncommercial 1.0.0 · **v2.0.3**  
-SmartScreen may appear: binaries are **unsigned**.
+🇫🇷 **FR** — Atelier d’outils locaux. Cursor construit. Mr-Aurevo-X teste et valide.  
+Gratuit · autant local que possible · sans compte.
 
 </td>
 </tr>
 </table>
 
-| Hub | FR | EN | Visibilité / Visibility | Version |
-|:--|:--|:--|:--|:--|
-| 💻 [Système](https://github.com/Mr-Aurevo-X/Hub-Systeme) | ménage · RAM · process · désinstall | cleanup · RAM · processes · uninstall | **public** | [v2.0.3](https://github.com/Mr-Aurevo-X/Hub-Systeme/releases/tag/v2.0.3) |
-| 📡 [Réseau](https://github.com/Mr-Aurevo-X/Hub-Reseau) | adaptateurs · carte · traffic · Wi‑Fi | adapters · map · traffic · Wi‑Fi | **public** | [v2.0.3](https://github.com/Mr-Aurevo-X/Hub-Reseau/releases/tag/v2.0.3) |
-| 🛡️ [Sécurité](https://github.com/Mr-Aurevo-X/Hub-Securite) | FileGuard · CertView · RepoRadar · WinAudit | FileGuard · CertView · RepoRadar · WinAudit | **public** | [v2.0.3](https://github.com/Mr-Aurevo-X/Hub-Securite/releases/tag/v2.0.3) |
-| 🧰 [Utilitaires](https://github.com/Mr-Aurevo-X/Hub-Utilitaires) | UtilKit + MediaKit | UtilKit + MediaKit | **public** | [v2.0.3](https://github.com/Mr-Aurevo-X/Hub-Utilitaires/releases/tag/v2.0.3) |
+---
 
-### 📦 Standalones
+<h2 id="windows">💬 <code>#workshop</code></h2>
 
-| App | FR | EN | Visibilité / Visibility | Version |
-|:--|:--|:--|:--|:--|
-| 📱 [QrTools](https://github.com/Mr-Aurevo-X/QrTools) | QR simple + lot | simple + batch QR | **public** | v2.0.2 |
-| 📐 [UnitConvert](https://github.com/Mr-Aurevo-X/UnitConvert) | unités + devises (BCE + cache offline) | units + currencies (ECB + offline cache) | **public** | v2.0.2 |
-| ⏱️ [TimeTools](https://github.com/Mr-Aurevo-X/TimeTools) | horodatage · chrono · Pomodoro | timestamps · stopwatch · Pomodoro | **public** | v2.0.2 |
-| 🖼️ [PixClean](https://github.com/Mr-Aurevo-X/PixClean) | strip EXIF / GPS / XMP | strip EXIF / GPS / XMP | **public** | v2.0.2 |
-| 📋 [GameChangelog](https://github.com/Mr-Aurevo-X/GameChangelog) | patch notes Steam | Steam patch notes | **public** | v1.0.5 |
-| 🎮 [Game Lounge](https://github.com/Mr-Aurevo-X/Game-Lounge) | hub de jeux web (28 \*-X, site statique) | web game hub (28 \*-X, static site) | **privé** / **private** | — |
-| ⚡ [SoftTunes](https://github.com/Mr-Aurevo-X/SoftTunes) | prépa session + HUD FPS *(pas un booster)* | session prep + FPS HUD *(not a booster)* | **public** | v2.0.4 |
-| 📊 [Dashboard](https://github.com/Mr-Aurevo-X/Dashboard-Releases) | CPU · GPU · RAM · ventilateurs · stockage · réseau | CPU · GPU · RAM · fans · storage · network | **public** | [v0.8.3](https://github.com/Mr-Aurevo-X/Dashboard-Releases/releases/tag/v0.8.3) |
-| ⚓ [LocalDock](https://github.com/Mr-Aurevo-X/LocalDock) | racines de confiance · scan · loopback | trust roots · scan · loopback | **public** | [v0.1.3](https://github.com/Mr-Aurevo-X/LocalDock/releases/tag/v0.1.3) |
+<div align="center"><a href="https://mr-aurevo-x.github.io"><img src="assets/workshop-terminal.svg" width="100%" alt="workshop terminal"/></a></div>
+
+<pre>[17:40] -!- <b>visitor</b> has joined <b>#workshop</b>
+[17:40] -!- Topic: free · local · no account · AI-built, human-tested
+[17:40] -!- <b>Mr-Aurevo-X</b> is op on #workshop</pre>
+
+<img src="assets/banner-windows.svg" width="100%" alt="windows"/>
+
+<pre>[17:40] &lt;<b>visitor</b>&gt; !tree windows
+[17:40] &lt;<b>Mr-Aurevo-X</b>&gt; here you go ↓
+
+<b>windows/</b>
+├── <b>hubs/</b>
+│   ├── 💻 <a href="https://github.com/Mr-Aurevo-X/Hub-Systeme">Système</a>               <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Systeme?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>cleanup · RAM · processes · uninstall</i>
+│   ├── 📡 <a href="https://github.com/Mr-Aurevo-X/Hub-Reseau">Réseau</a>                <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Reseau?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>adapters · map · traffic · Wi‑Fi</i>
+│   ├── 🛡️ <a href="https://github.com/Mr-Aurevo-X/Hub-Securite">Sécurité</a>              <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Securite?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>FileGuard · CertView · RepoRadar · WinAudit</i>
+│   └── 🧰 <a href="https://github.com/Mr-Aurevo-X/Hub-Utilitaires">Utilitaires</a>           <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Utilitaires?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>UtilKit + MediaKit</i>
+├── <b>standalones/</b>
+│   ├── 📱 <a href="https://github.com/Mr-Aurevo-X/QrTools">QrTools</a>               <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/QrTools?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>simple + batch QR</i>
+│   ├── 📐 <a href="https://github.com/Mr-Aurevo-X/UnitConvert">UnitConvert</a>           <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/UnitConvert?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>units + currencies (ECB + offline cache)</i>
+│   ├── ⏱️ <a href="https://github.com/Mr-Aurevo-X/TimeTools">TimeTools</a>             <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/TimeTools?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>timestamps · stopwatch · Pomodoro</i>
+│   ├── 🖼️ <a href="https://github.com/Mr-Aurevo-X/PixClean">PixClean</a>              <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/PixClean?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>strip EXIF / GPS / XMP</i>
+│   ├── 📋 <a href="https://github.com/Mr-Aurevo-X/GameChangelog">GameChangelog</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/GameChangelog?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>Steam patch notes</i>
+│   ├── ⚡ <a href="https://github.com/Mr-Aurevo-X/SoftTunes">SoftTunes</a>             <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/SoftTunes?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>session prep + FPS HUD (not a booster)</i>
+│   ├── 📊 <a href="https://github.com/Mr-Aurevo-X/Dashboard-Releases">Dashboard</a>             <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Dashboard-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>CPU · GPU · RAM · fans · storage · network</i>
+│   └── ⚓ <a href="https://github.com/Mr-Aurevo-X/LocalDock">LocalDock</a>             <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/LocalDock?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>trust roots · scan · loopback</i>
+└── <b>private/</b>
+    ├── 🏆 AchievoX              🔒 <i>private</i>  <i>personal Steam achievement manager</i>
+    ├── 🔐 LocalCrypt            🔒 <i>private</i>  <i>encode · encrypt · vault (AES-256-GCM)</i>
+    └── 🐕 K-9                   🔒 <i>private</i>  <i>offline network traffic monitor</i></pre>
+
+<a name="linux"></a>
+<img src="assets/banner-linux.svg" width="100%" alt="linux"/>
+
+<pre>[17:41] &lt;<b>visitor</b>&gt; !tree linux
+[17:41] &lt;<b>Mr-Aurevo-X</b>&gt; here you go ↓
+
+<b>linux/</b>
+├── <b>hubs/</b>
+│   ├── 🎛️ <a href="https://github.com/Mr-Aurevo-X/Linux-Command">Linux-Command</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Linux-Command?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>optional launcher / commander</i>
+│   ├── 💻 <a href="https://github.com/Mr-Aurevo-X/Hub-Systeme-Linux">Hub-Système</a>           <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Systeme-Linux?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>health · processes · packages · disks · logs</i>
+│   ├── 📡 <a href="https://github.com/Mr-Aurevo-X/Hub-Reseau-Linux">Hub-Réseau</a>            <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Reseau-Linux?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>interfaces · fleet · diagnostics</i>
+│   ├── 🛡️ <a href="https://github.com/Mr-Aurevo-X/Hub-Securite-Linux">Hub-Sécurité</a>          <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Securite-Linux?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>audit · secrets · permissions</i>
+│   ├── 🧰 <a href="https://github.com/Mr-Aurevo-X/Hub-Utilitaires-Linux">Hub-Utilitaires</a>       <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Utilitaires-Linux?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>search · hash · PDF · images · disk map</i>
+│   └── 🔧 <a href="https://github.com/Mr-Aurevo-X/Hub-Dev-Linux">Hub-Dev</a>               <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Dev-Linux?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>loopback + local ports</i>
+├── <b>standalones/</b>
+│   └── 📊 <a href="https://github.com/Mr-Aurevo-X/linux-flatpak-releases">Crypto-Tracker</a>        <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/linux-flatpak-releases?style=flat-square&label=&color=0e7490&display_name=release" alt="release" align="top"/>  <i>local crypto watch — not an exchange</i>
+└── <b>private/</b>
+    ├── 📊 Dashboard-Linux       🔒 <i>private</i>  <i>Linux port of Dashboard (Flatpak)</i>
+    └── 🔐 LocalCrypt            🔒 <i>private</i>  <i>encode · encrypt · vault (AES-256-GCM)</i></pre>
+
+<img src="assets/banner-self-hosted.svg" width="100%" alt="self-hosted"/>
+
+<pre>[17:41] &lt;<b>visitor</b>&gt; !tree self-hosted
+[17:41] &lt;<b>Mr-Aurevo-X</b>&gt; here you go ↓
+
+<b>self-hosted/</b>
+├── 🖥️ <a href="https://github.com/Mr-Aurevo-X/FakeVPS">FakeVPS</a>                   <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/FakeVPS?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>local Ubuntu VPS rehearsal</i>
+└── 🤖 <a href="https://github.com/Mr-Aurevo-X/Mr-X-Sentinel">Mr-X-Sentinel</a>             <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Mr-X-Sentinel?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>self-hosted Discord bot</i></pre>
+
+<img src="assets/banner-web.svg" width="100%" alt="web"/>
+
+<pre>[17:41] &lt;<b>visitor</b>&gt; !tree web
+[17:41] &lt;<b>Mr-Aurevo-X</b>&gt; here you go ↓
+
+<b>web/</b>
+└── <b>private/</b>
+    ├── 🎮 Game-Lounge           🔒 <i>private</i>  <i>web game hub (28 *-X games)</i>
+    ├── 📰 GamingView            🔒 <i>private</i>  <i>news digest: gaming · AI · IT · industry</i>
+    └── 🗞️ Plurivue              🔒 <i>private</i>  <i>impartial Belgian news digest</i></pre>
+
+<img src="assets/banner-android.svg" width="100%" alt="android"/>
+
+<pre>[17:42] &lt;<b>visitor</b>&gt; !tree android
+[17:42] &lt;<b>Mr-Aurevo-X</b>&gt; here you go ↓
+
+<b>android/</b>
+└── <b>private/</b>
+    ├── 🗄️ VaultApp              🔒 <i>private</i>  <i>offline AES vault for Android</i>
+    └── 💬 Triade                🔒 <i>private</i>  <i>private P2P messenger for Android (Tor)</i></pre>
+
+<pre>[17:42] &lt;<b>visitor</b>&gt; !telemetry
+[17:42] &lt;<b>Mr-Aurevo-X</b>&gt; none. ever.
+[17:42] &lt;<b>visitor</b>&gt; !account
+[17:42] &lt;<b>Mr-Aurevo-X</b>&gt; not required.
+[17:43] -!- <b>visitor</b> has quit (going to download something)</pre>
+
+<sub>21 public tools · 9 private projects · no telemetry · no account</sub>
 
 ---
 
-<h2 id="linux">🐧 Linux</h2>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🐧 Linux Command — c’est quoi
-
-**Linux Command**, c’est le **commander / launcher optionnel** (Tauri) : grille des hubs, lien dépôt GitHub, vérif GitHub en lecture seule.  
-Les hubs sont des **apps GTK 4 autonomes** — tu n’es pas obligé d’installer le launcher.
-
-</td>
-<td width="50%" valign="top">
-
-### 🐧 Linux Command — what it is
-
-**Linux Command** is the **optional commander / launcher** (Tauri): hub grid, GitHub repo link, read-only GitHub version check.  
-Hubs are **standalone GTK 4 apps** — you don’t have to install the launcher.
-
-</td>
-</tr>
-</table>
-
-| App | FR | EN | Visibilité / Visibility | Version |
-|:--|:--|:--|:--|:--|
-| 🎛️ [Linux Command](https://github.com/Mr-Aurevo-X/Linux-Command) | launcher / commander (optionnel) | optional launcher / commander | **public** | [v0.2.7](https://github.com/Mr-Aurevo-X/Linux-Command/releases/tag/v0.2.7) |
-| 💻 [Hub Système](https://github.com/Mr-Aurevo-X/Hub-Systeme-Linux) | santé · process · paquets · disques · journaux | health · processes · packages · disks · logs | **public** | [v1.1.5](https://github.com/Mr-Aurevo-X/Hub-Systeme-Linux/releases/tag/v1.1.5) |
-| 📡 [Hub Réseau](https://github.com/Mr-Aurevo-X/Hub-Reseau-Linux) | interfaces · flotte · diagnostic | interfaces · fleet · diagnostics | **public** | [v1.3.6](https://github.com/Mr-Aurevo-X/Hub-Reseau-Linux/releases/tag/v1.3.6) |
-| 🛡️ [Hub Sécurité](https://github.com/Mr-Aurevo-X/Hub-Securite-Linux) | audit · secrets · permissions | audit · secrets · permissions | **public** | [v1.3.5](https://github.com/Mr-Aurevo-X/Hub-Securite-Linux/releases/tag/v1.3.5) |
-| 🧰 [Hub Utilitaires](https://github.com/Mr-Aurevo-X/Hub-Utilitaires-Linux) | search · hash · PDF · images · disk map | search · hash · PDF · images · disk map | **public** | [v1.1.6](https://github.com/Mr-Aurevo-X/Hub-Utilitaires-Linux/releases/tag/v1.1.6) |
-| 🔧 [Hub Dev](https://github.com/Mr-Aurevo-X/Hub-Dev-Linux) | loopback + ports locaux | loopback + local ports | **public** | [v1.2.9](https://github.com/Mr-Aurevo-X/Hub-Dev-Linux/releases/tag/v1.2.9) |
-
-### 📦 Standalones
-
-| App | FR | EN | Visibilité / Visibility | Version |
-|:--|:--|:--|:--|:--|
-| 📊 [Crypto Tracker](https://github.com/Mr-Aurevo-X/crypto-tracker) | surveillance crypto **locale** — pas un exchange, pas d’achat/vente | **local** crypto watch — not an exchange, no buy/sell | **privé** (sources) · **Flatpak public** / **private** (source) · **public Flatpak** | [Flatpak 2.0.17](https://github.com/Mr-Aurevo-X/linux-flatpak-releases/releases/tag/crypto-tracker-v2.0.17) |
-| 🎮 [Game Lounge](https://github.com/Mr-Aurevo-X/Game-Lounge) | hub de jeux web (28 \*-X, site statique) | web game hub (28 \*-X, static site) | **privé** / **private** | — |
-
----
-
-<h2 id="ia">⚡ IA</h2>
+<h2 id="ia">⚡ How it's built · <i>Comment c’est construit</i></h2>
 
 <div align="center">
 
-<img src="assets/ia-matrix.svg" alt="Mr-Aurevo-X — IA session" width="100%"/>
+<img src="assets/ia-matrix.svg" alt="Mr-Aurevo-X — AI session" width="100%"/>
 
 </div>
 
@@ -135,12 +133,12 @@ Hubs are **standalone GTK 4 apps** — you don’t have to install the launcher.
 <tr>
 <td width="50%" valign="top">
 
-L’IA construit et opère. Mr-Aurevo-X apporte les idées, casse / teste, et valide.
+Cursor AI builds and operates. Mr-Aurevo-X brings ideas, stress-tests, and the green light.
 
 </td>
 <td width="50%" valign="top">
 
-Cursor AI builds and operates. Mr-Aurevo-X brings ideas, stress-tests, and the green light.
+<sub>🇫🇷 L’IA construit et opère. Mr-Aurevo-X apporte les idées, casse / teste, et valide.</sub>
 
 </td>
 </tr>
@@ -148,14 +146,9 @@ Cursor AI builds and operates. Mr-Aurevo-X brings ideas, stress-tests, and the g
 
 ```diff
 + CURSOR ......... architecture, code, tooling, ship
-+ MR-AUREVO-X .... idées, tests réels, QA, feu vert
-! RÈGLE .......... si ça sort, l’IA l’a écrit — je l’ai validé
++ MR-AUREVO-X .... ideas, real-world tests, QA, green light
+! RULE ........... if it ships, AI wrote it — I signed it off
 ```
-
-| Projet | FR | EN | Visibilité / Visibility | Version |
-|:--|:--|:--|:--|:--|
-| 🖥️ [FakeVPS](https://github.com/Mr-Aurevo-X/FakeVPS) | Ubuntu local style VPS | local Ubuntu VPS rehearsal | **public** | v1.0.0 |
-| 🤖 [Mr-X Sentinel](https://github.com/Mr-Aurevo-X/Mr-X-Sentinel) | bot Discord self-host | self-hosted Discord bot | **public** · figé / frozen | v2.0.0 |
 
 ---
 
@@ -172,19 +165,21 @@ Cursor AI builds and operates. Mr-Aurevo-X brings ideas, stress-tests, and the g
 <tr>
 <td width="50%" valign="top">
 
-Dons **facultatifs** pour l’atelier (outils gratuits, infra, temps QA).  
-Copie l’adresse depuis le tableau — **jamais** depuis une capture d’écran.
+**Optional** tips for the workshop (free tools, infra, QA time).  
+Copy addresses from the table — **never** from a screenshot.
 
 </td>
 <td width="50%" valign="top">
 
-**Optional** tips for the workshop (free tools, infra, QA time).  
-Copy addresses from the table — **never** from a screenshot.
+Dons **facultatifs** pour l’atelier (outils gratuits, infra, temps QA).  
+Copie l’adresse depuis le tableau — **jamais** depuis une capture d’écran.
 
 </td>
 </tr>
 </table>
 
+<details>
+<summary><strong>Afficher les adresses · Show addresses</strong> (11 réseaux / networks)</summary>
 <br/>
 
 <table>
@@ -211,13 +206,15 @@ Copy addresses from the table — **never** from a screenshot.
 </tbody>
 </table>
 
+</details>
+
 ---
 
 <div align="center">
 
-[![Catalogue](https://img.shields.io/badge/Catalogue-github.io-00f0ff?style=for-the-badge&labelColor=050807)](https://mr-aurevo-x.github.io)
-[![Discord](https://img.shields.io/badge/Discord-Mr--Aurevo--X-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=050807)](https://discord.com/users/406891052516114442)
-[![Crypto](https://img.shields.io/badge/Crypto-dons_·_tips-f7931a?style=for-the-badge&logo=bitcoin&logoColor=050807&labelColor=050807)](https://github.com/Mr-Aurevo-X#user-content-support)
+[![Catalogue](https://img.shields.io/badge/Catalogue-0e7490?style=for-the-badge&logo=githubpages&logoColor=white)](https://mr-aurevo-x.github.io)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/406891052516114442)
+[![Donate](https://img.shields.io/badge/Donate-f7931a?style=for-the-badge&logo=bitcoin&logoColor=white)](https://github.com/Mr-Aurevo-X#user-content-support)
 
 **Built by Cursor AI · Ideas & QA by Mr-Aurevo-X**
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="84" viewBox="0 0 900 84">
+<style>.t{font:800 40px 'Segoe UI',Arial,sans-serif;letter-spacing:8px;fill:#39ff14}.s{font:600 13px Consolas,Menlo,monospace;letter-spacing:3px;fill:#8b949e}
+.g{animation:fl 4s infinite}@keyframes fl{0%,92%,100%{opacity:1}93%{opacity:.35}95%{opacity:1}96%{opacity:.5}}</style>
+<defs><filter id="glow"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="900" height="84" rx="10" fill="#050807"/>
+<rect x="0" y="80" width="900" height="4" fill="#39ff14" opacity=".8"/>
+<text x="28" y="52" class="t g" filter="url(#glow)">WINDOWS</text>
+<text x="872" y="50" text-anchor="end" class="s">PC COMMAND · 12 TOOLS · 3 PRIVATE</text>
+</svg>

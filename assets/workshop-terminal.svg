@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="mr-aurevo-x workshop terminal">
+<style>
+.cmd{font:600 15px Consolas,Menlo,'DejaVu Sans Mono',monospace;fill:#e6edf3}
+.p{fill:#39ff14}
+.out{white-space:pre;font:14px Consolas,Menlo,'DejaVu Sans Mono',monospace;fill:#00f0ff}
+.ttl{font:12px Consolas,Menlo,monospace;fill:#8b949e}
+</style>
+<defs><clipPath id="c0"><rect x="24" y="54" width="0" height="22"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0" calcMode="discrete" begin="0.40s" dur="0.44s" fill="freeze"/></rect></clipPath><clipPath id="c1"><rect x="24" y="112" width="0" height="22"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0" calcMode="discrete" begin="1.79s" dur="0.82s" fill="freeze"/></rect></clipPath><clipPath id="c2"><rect x="24" y="170" width="0" height="22"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0;189.0;198.0;207.0;216.0;225.0;234.0;243.0;252.0;261.0;270.0;279.0;288.0;297.0;306.0;315.0;324.0;333.0;342.0" calcMode="discrete" begin="3.56s" dur="2.09s" fill="freeze"/></rect></clipPath>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00f0ff"/><stop offset="1" stop-color="#39ff14"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="248" rx="12" fill="#050807" stroke="url(#g)" stroke-width="2"/>
+<rect x="1" y="1" width="898" height="30" rx="12" fill="#0b1210"/>
+<circle cx="22" cy="16" r="5.5" fill="#ff5f56"/><circle cx="40" cy="16" r="5.5" fill="#ffbd2e"/><circle cx="58" cy="16" r="5.5" fill="#27c93f"/>
+<text x="450.0" y="20" text-anchor="middle" class="ttl">mr-aurevo-x@workshop: ~</text>
+<text x="24" y="70" class="cmd" clip-path="url(#c0)"><tspan class="p">$</tspan> whoami</text>
+<text x="24" y="94" class="out" opacity="0">mr-aurevo-x · local-first tools workshop · AI-built, human-tested<animate attributeName="opacity" from="0" to="1" begin="1.19s" dur="0.3s" fill="freeze"/></text>
+<text x="24" y="128" class="cmd" clip-path="url(#c1)"><tspan class="p">$</tspan> ls ~/workshop</text>
+<text x="24" y="152" class="out" opacity="0">windows/ (12 · 3 priv)   linux/ (7 · 2 priv)   self-hosted/ (2)   web/ (3 priv)   android/ (2 priv)<animate attributeName="opacity" from="0" to="1" begin="2.96s" dur="0.3s" fill="freeze"/></text>
+<text x="24" y="186" class="cmd" clip-path="url(#c2)"><tspan class="p">$</tspan> ./launch --no-telemetry --no-account</text>
+<text x="24" y="210" class="out" opacity="0">✔ ready — free, local, no account. Scroll down ↓<animate attributeName="opacity" from="0" to="1" begin="6.00s" dur="0.3s" fill="freeze"/></text>
+<rect x="24" y="224" width="9" height="16" fill="#39ff14" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="1s" begin="6.60s" repeatCount="indefinite"/></rect>
+</svg>
