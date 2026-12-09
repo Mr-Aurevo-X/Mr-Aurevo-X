@@ -77,8 +77,8 @@ SmartScreen may appear: binaries are **unsigned**.
 | 📋 [GameChangelog](https://github.com/Mr-Aurevo-X/GameChangelog) | patch notes Steam | Steam patch notes | **public** | v1.0.5 |
 | 🎮 [Game Lounge](https://github.com/Mr-Aurevo-X/Game-Lounge) | hub de jeux web (28 \*-X, site statique) | web game hub (28 \*-X, static site) | **privé** / **private** | — |
 | ⚡ [SoftTunes](https://github.com/Mr-Aurevo-X/SoftTunes) | prépa session + HUD FPS *(pas un booster)* | session prep + FPS HUD *(not a booster)* | **public** | v2.0.4 |
-| 📊 [Dashboard](https://github.com/Mr-Aurevo-X/Dashboard-Releases) | CPU · GPU · RAM · ventilateurs · stockage · réseau | CPU · GPU · RAM · fans · storage · network | **public** | [v0.8.2](https://github.com/Mr-Aurevo-X/Dashboard-Releases/releases/tag/v0.8.2) |
-| ⚓ [LocalDock](https://github.com/Mr-Aurevo-X/LocalDock) | racines de confiance · scan · loopback | trust roots · scan · loopback | **public** | [v0.1.2](https://github.com/Mr-Aurevo-X/LocalDock/releases/tag/v0.1.2) |
+| 📊 [Dashboard](https://github.com/Mr-Aurevo-X/Dashboard-Releases) | CPU · GPU · RAM · ventilateurs · stockage · réseau | CPU · GPU · RAM · fans · storage · network | **public** | [v0.8.3](https://github.com/Mr-Aurevo-X/Dashboard-Releases/releases/tag/v0.8.3) |
+| ⚓ [LocalDock](https://github.com/Mr-Aurevo-X/LocalDock) | racines de confiance · scan · loopback | trust roots · scan · loopback | **public** | [v0.1.3](https://github.com/Mr-Aurevo-X/LocalDock/releases/tag/v0.1.3) |
 
 ---
 
