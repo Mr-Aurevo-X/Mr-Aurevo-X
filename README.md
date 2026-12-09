@@ -55,7 +55,7 @@ Gratuit · autant local que possible · sans compte.
 │   ├── <b>news/</b>
 │   │   ├── 🪙 <a href="https://github.com/Mr-Aurevo-X/CryptoView-Releases">CryptoView</a>        <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/CryptoView-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>crypto news · prices · bubbles · research</i>
 │   │   ├── 📰 <a href="https://github.com/Mr-Aurevo-X/GamingView-Releases">GamingView</a>        <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/GamingView-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>news digest: gaming · AI · IT · industry</i>
-│   │   ├── 🗞️ <a href="https://github.com/Mr-Aurevo-X/PluriView-Releases">PluriView</a>         <img src="https://img.shields.io/badge/-soon-555?style=flat-square" alt="soon" align="top"/>  <i>local news reader: BE · FR · LU · EU · world</i>
+│   │   ├── 🗞️ <a href="https://github.com/Mr-Aurevo-X/PluriView-Releases">PluriView</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/PluriView-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>local news reader: BE · FR · LU · EU · world</i>
 │   │   └── 📋 <a href="https://github.com/Mr-Aurevo-X/GameChangelog">GameChangelog</a>     <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/GameChangelog?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>Steam patch notes</i>
 │   ├── <b>gaming/</b>
 │   │   └── ⚡ <a href="https://github.com/Mr-Aurevo-X/SoftTunes">SoftTunes</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/SoftTunes?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>session prep + FPS HUD (not a booster)</i>
