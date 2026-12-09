@@ -55,6 +55,7 @@ Gratuit · autant local que possible · sans compte.
 │   ├── 📋 <a href="https://github.com/Mr-Aurevo-X/GameChangelog">GameChangelog</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/GameChangelog?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>Steam patch notes</i>
 │   ├── ⚡ <a href="https://github.com/Mr-Aurevo-X/SoftTunes">SoftTunes</a>             <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/SoftTunes?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>session prep + FPS HUD (not a booster)</i>
 │   ├── 📊 <a href="https://github.com/Mr-Aurevo-X/Dashboard-Releases">Dashboard</a>             <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Dashboard-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>CPU · GPU · RAM · fans · storage · network</i>
+│   ├── 🪙 <a href="https://github.com/Mr-Aurevo-X/CryptoView-Releases">CryptoView</a>            <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/CryptoView-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>crypto news · prices · bubbles · research</i>
 │   └── ⚓ <a href="https://github.com/Mr-Aurevo-X/LocalDock">LocalDock</a>             <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/LocalDock?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>trust roots · scan · loopback</i>
 └── <b>private/</b>
     ├── 🏆 AchievoX              🔒 <i>private</i>  <i>personal Steam achievement manager</i>
@@ -98,7 +99,6 @@ Gratuit · autant local que possible · sans compte.
 <b>web/</b>
 └── <b>private/</b>
     ├── 🎮 Game-Lounge           🔒 <i>private</i>  <i>web game hub (28 *-X games)</i>
-    ├── 🪙 CryptoView            🔒 <i>private</i>  <i>crypto digest: news · prices · coin sheets · research</i>
     ├── 📰 GamingView            🔒 <i>private</i>  <i>news digest: gaming · AI · IT · industry</i>
     └── 🗞️ Plurivue              🔒 <i>private</i>  <i>impartial Belgian news digest</i></pre>
 
