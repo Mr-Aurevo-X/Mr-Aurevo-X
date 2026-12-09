@@ -48,15 +48,20 @@ Gratuit · autant local que possible · sans compte.
 │   ├── 🛡️ <a href="https://github.com/Mr-Aurevo-X/Hub-Securite">Sécurité</a>              <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Securite?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>FileGuard · CertView · RepoRadar · WinAudit</i>
 │   └── 🧰 <a href="https://github.com/Mr-Aurevo-X/Hub-Utilitaires">Utilitaires</a>           <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Utilitaires?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>UtilKit + MediaKit</i>
 ├── <b>standalones/</b>
-│   ├── 📱 <a href="https://github.com/Mr-Aurevo-X/QrTools">QrTools</a>               <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/QrTools?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>simple + batch QR</i>
-│   ├── 📐 <a href="https://github.com/Mr-Aurevo-X/UnitConvert">UnitConvert</a>           <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/UnitConvert?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>units + currencies (ECB + offline cache)</i>
-│   ├── ⏱️ <a href="https://github.com/Mr-Aurevo-X/TimeTools">TimeTools</a>             <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/TimeTools?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>timestamps · stopwatch · Pomodoro</i>
-│   ├── 🖼️ <a href="https://github.com/Mr-Aurevo-X/PixClean">PixClean</a>              <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/PixClean?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>strip EXIF / GPS / XMP</i>
-│   ├── 📋 <a href="https://github.com/Mr-Aurevo-X/GameChangelog">GameChangelog</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/GameChangelog?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>Steam patch notes</i>
-│   ├── ⚡ <a href="https://github.com/Mr-Aurevo-X/SoftTunes">SoftTunes</a>             <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/SoftTunes?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>session prep + FPS HUD (not a booster)</i>
-│   ├── 📊 <a href="https://github.com/Mr-Aurevo-X/Dashboard-Releases">Dashboard</a>             <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Dashboard-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>CPU · GPU · RAM · fans · storage · network</i>
-│   ├── 🪙 <a href="https://github.com/Mr-Aurevo-X/CryptoView-Releases">CryptoView</a>            <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/CryptoView-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>crypto news · prices · bubbles · research</i>
-│   └── ⚓ <a href="https://github.com/Mr-Aurevo-X/LocalDock">LocalDock</a>             <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/LocalDock?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>trust roots · scan · loopback</i>
+│   ├── <b>utils/</b>
+│   │   ├── 📱 <a href="https://github.com/Mr-Aurevo-X/QrTools">QrTools</a>           <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/QrTools?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>simple + batch QR</i>
+│   │   ├── 📐 <a href="https://github.com/Mr-Aurevo-X/UnitConvert">UnitConvert</a>       <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/UnitConvert?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>units + currencies (ECB + offline cache)</i>
+│   │   └── ⏱️ <a href="https://github.com/Mr-Aurevo-X/TimeTools">TimeTools</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/TimeTools?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>timestamps · stopwatch · Pomodoro</i>
+│   ├── <b>gaming/</b>
+│   │   ├── 📋 <a href="https://github.com/Mr-Aurevo-X/GameChangelog">GameChangelog</a>     <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/GameChangelog?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>Steam patch notes</i>
+│   │   └── ⚡ <a href="https://github.com/Mr-Aurevo-X/SoftTunes">SoftTunes</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/SoftTunes?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>session prep + FPS HUD (not a booster)</i>
+│   ├── <b>privacy/</b>
+│   │   ├── 🖼️ <a href="https://github.com/Mr-Aurevo-X/PixClean">PixClean</a>          <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/PixClean?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>strip EXIF / GPS / XMP</i>
+│   │   └── ⚓ <a href="https://github.com/Mr-Aurevo-X/LocalDock">LocalDock</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/LocalDock?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>trust roots · scan · loopback</i>
+│   ├── <b>monitoring/</b>
+│   │   └── 📊 <a href="https://github.com/Mr-Aurevo-X/Dashboard-Releases">Dashboard</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Dashboard-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>CPU · GPU · RAM · fans · storage · network</i>
+│   └── <b>finance/</b>
+│       └── 🪙 <a href="https://github.com/Mr-Aurevo-X/CryptoView-Releases">CryptoView</a>        <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/CryptoView-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>crypto news · prices · bubbles · research</i>
 └── <b>private/</b>
     ├── 🏆 AchievoX              🔒 <i>private</i>  <i>personal Steam achievement manager</i>
     ├── 🔐 LocalCrypt            🔒 <i>private</i>  <i>encode · encrypt · vault (AES-256-GCM)</i>
@@ -77,7 +82,8 @@ Gratuit · autant local que possible · sans compte.
 │   ├── 🧰 <a href="https://github.com/Mr-Aurevo-X/Hub-Utilitaires-Linux">Hub-Utilitaires</a>       <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Utilitaires-Linux?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>search · hash · PDF · images · disk map</i>
 │   └── 🔧 <a href="https://github.com/Mr-Aurevo-X/Hub-Dev-Linux">Hub-Dev</a>               <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Dev-Linux?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>loopback + local ports</i>
 ├── <b>standalones/</b>
-│   └── 📊 <a href="https://github.com/Mr-Aurevo-X/linux-flatpak-releases">Crypto-Tracker</a>        <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/linux-flatpak-releases?style=flat-square&label=&color=0e7490&display_name=release" alt="release" align="top"/>  <i>local crypto watch — not an exchange</i>
+│   └── <b>finance/</b>
+│       └── 📊 <a href="https://github.com/Mr-Aurevo-X/linux-flatpak-releases">Crypto-Tracker</a>    <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/linux-flatpak-releases?style=flat-square&label=&color=0e7490&display_name=release" alt="release" align="top"/>  <i>local crypto watch — not an exchange</i>
 └── <b>private/</b>
     ├── 📊 Dashboard-Linux       🔒 <i>private</i>  <i>Linux port of Dashboard (Flatpak)</i>
     └── 🔐 LocalCrypt            🔒 <i>private</i>  <i>encode · encrypt · vault (AES-256-GCM)</i></pre>
