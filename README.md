@@ -13,13 +13,13 @@
 <tr>
 <td width="50%" valign="top">
 
-🇬🇧 **EN** — Local-first tools workshop. Cursor builds. Mr-Aurevo-X QAs and signs off.  
+🇬🇧 **EN** — Local-first tools workshop. Claude/Cursor builds. Mr-Aurevo-X QAs and signs off.  
 Free · as local as possible · no account.
 
 </td>
 <td width="50%" valign="top">
 
-🇫🇷 **FR** — Atelier d’outils locaux. Cursor construit. Mr-Aurevo-X teste et valide.  
+🇫🇷 **FR** — Atelier d’outils locaux. Claude/Cursor construit. Mr-Aurevo-X teste et valide.  
 Gratuit · autant local que possible · sans compte.
 
 </td>
@@ -133,7 +133,7 @@ Gratuit · autant local que possible · sans compte.
 <tr>
 <td width="50%" valign="top">
 
-Cursor AI builds and operates. Mr-Aurevo-X brings ideas, stress-tests, and the green light.
+Claude/Cursor builds and operates. Mr-Aurevo-X brings ideas, stress-tests, and the green light.
 
 </td>
 <td width="50%" valign="top">
@@ -145,7 +145,7 @@ Cursor AI builds and operates. Mr-Aurevo-X brings ideas, stress-tests, and the g
 </table>
 
 ```diff
-+ CURSOR ......... architecture, code, tooling, ship
++ CLAUDE/CURSOR .. architecture, code, tooling, ship
 + MR-AUREVO-X .... ideas, real-world tests, QA, green light
 ! RULE ........... if it ships, AI wrote it — I signed it off
 ```
@@ -216,7 +216,7 @@ Copie l’adresse depuis le tableau — **jamais** depuis une capture d’écran
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/406891052516114442)
 [![Donate](https://img.shields.io/badge/Donate-f7931a?style=for-the-badge&logo=bitcoin&logoColor=white)](https://github.com/Mr-Aurevo-X#user-content-support)
 
-**Built by Cursor AI · Ideas & QA by Mr-Aurevo-X**
+**Built by Claude/Cursor · Ideas & QA by Mr-Aurevo-X**
 
 `end_of_transmission // stay curious`
 
