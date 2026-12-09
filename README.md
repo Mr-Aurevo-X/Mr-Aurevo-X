@@ -98,6 +98,7 @@ Gratuit · autant local que possible · sans compte.
 <b>web/</b>
 └── <b>private/</b>
     ├── 🎮 Game-Lounge           🔒 <i>private</i>  <i>web game hub (28 *-X games)</i>
+    ├── 🪙 CryptoView            🔒 <i>private</i>  <i>crypto digest: news · prices · coin sheets · research</i>
     ├── 📰 GamingView            🔒 <i>private</i>  <i>news digest: gaming · AI · IT · industry</i>
     └── 🗞️ Plurivue              🔒 <i>private</i>  <i>impartial Belgian news digest</i></pre>
 
