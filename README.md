@@ -116,6 +116,9 @@ Gratuit · autant local que possible · sans compte.
 <b>android/</b>
 └── <b>private/</b>
     ├── 🗄️ VaultApp              🔒 <i>private</i>  <i>offline AES vault for Android</i>
+    ├── 🪙 CryptoView-Android    🔒 <i>private</i>  <i>Android port of CryptoView (APK)</i>
+    ├── 📰 GamingView-Android    🔒 <i>private</i>  <i>Android port of GamingView (APK)</i>
+    ├── 🗞️ PluriView-Android     🔒 <i>private</i>  <i>Android port of PluriView (APK)</i>
     └── 💬 Triade                🔒 <i>private</i>  <i>private P2P messenger for Android (Tor)</i></pre>
 
 <pre>[17:42] &lt;<b>visitor</b>&gt; !telemetry
