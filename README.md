@@ -117,6 +117,7 @@ Gratuit · autant local que possible · sans compte.
 <b>android/</b>
 └── <b>private/</b>
     ├── 🗄️ VaultApp              🔒 <i>private</i>  <i>offline AES vault for Android</i>
+    ├── 📊 Dashboard-Android     🔒 <i>private</i>  <i>Android port of Dashboard (phone gauges)</i>
     ├── 🪙 CryptoView-Android    🔒 <i>private</i>  <i>Android port of CryptoView (APK)</i>
     ├── 📰 GamingView-Android    🔒 <i>private</i>  <i>Android port of GamingView (APK)</i>
     ├── 🗞️ PluriView-Android     🔒 <i>private</i>  <i>Android port of PluriView (APK)</i>
