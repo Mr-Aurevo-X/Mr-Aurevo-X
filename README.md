@@ -66,6 +66,7 @@ Gratuit · autant local que possible · sans compte.
 │       └── 📊 <a href="https://github.com/Mr-Aurevo-X/Dashboard-Releases">Dashboard</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Dashboard-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>CPU · GPU · RAM · fans · storage · network</i>
 └── <b>private/</b>
     ├── 🏆 AchievoX              🔒 <i>private</i>  <i>personal Steam achievement manager</i>
+    ├── 🎞️ FrameScope            🔒 <i>private</i>  <i>game performance analyzer (PresentMon/ETW)</i>
     ├── 🔐 LocalCrypt            🔒 <i>private</i>  <i>encode · encrypt · vault (AES-256-GCM)</i>
     └── 🐕 K-9                   🔒 <i>private</i>  <i>offline network traffic monitor</i></pre>
 

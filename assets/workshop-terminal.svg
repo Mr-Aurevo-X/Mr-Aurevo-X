@@ -14,7 +14,7 @@
 <text x="24" y="70" class="cmd" clip-path="url(#c0)"><tspan class="p">$</tspan> whoami</text>
 <text x="24" y="94" class="out" opacity="0">mr-aurevo-x · local-first tools workshop · AI-built, human-tested<animate attributeName="opacity" from="0" to="1" begin="1.19s" dur="0.3s" fill="freeze"/></text>
 <text x="24" y="128" class="cmd" clip-path="url(#c1)"><tspan class="p">$</tspan> ls ~/workshop</text>
-<text x="24" y="152" class="out" opacity="0">windows/ (15 · 3 priv)   linux/ (7 · 2 priv)   self-hosted/ (2)   web/ (1 priv)   android/ (5 priv)<animate attributeName="opacity" from="0" to="1" begin="2.96s" dur="0.3s" fill="freeze"/></text>
+<text x="24" y="152" class="out" opacity="0">windows/ (15 · 4 priv)   linux/ (7 · 2 priv)   self-hosted/ (2)   web/ (1 priv)   android/ (5 priv)<animate attributeName="opacity" from="0" to="1" begin="2.96s" dur="0.3s" fill="freeze"/></text>
 <text x="24" y="186" class="cmd" clip-path="url(#c2)"><tspan class="p">$</tspan> ./launch --no-telemetry --no-account</text>
 <text x="24" y="210" class="out" opacity="0">✔ ready — free, local, no account. Scroll down ↓<animate attributeName="opacity" from="0" to="1" begin="6.00s" dur="0.3s" fill="freeze"/></text>
 <rect x="24" y="224" width="9" height="16" fill="#39ff14" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="1s" begin="6.60s" repeatCount="indefinite"/></rect>
