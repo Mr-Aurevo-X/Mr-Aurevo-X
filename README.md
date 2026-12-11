@@ -67,8 +67,10 @@ Gratuit · autant local que possible · sans compte.
 └── <b>private/</b>
     ├── 🏆 AchievoX              🔒 <i>private</i>  <i>personal Steam achievement manager</i>
     ├── 🎞️ FrameScope            🔒 <i>private</i>  <i>game performance analyzer (PresentMon/ETW)</i>
+    ├── 📼 BlackBox              🔒 <i>private</i>  <i>flight recorder: what changed before a crash</i>
     ├── 🔐 LocalCrypt            🔒 <i>private</i>  <i>encode · encrypt · vault (AES-256-GCM)</i>
-    └── 🐕 K-9                   🔒 <i>private</i>  <i>offline network traffic monitor</i></pre>
+    ├── 🐕 K-9                   🔒 <i>private</i>  <i>offline network traffic monitor</i>
+    └── 🫧 VoidBlob              🔒 <i>private</i>  <i>desktop pet that reacts to RAM · CPU · disk</i></pre>
 
 <a name="linux"></a>
 <img src="assets/banner-linux.svg" width="100%" alt="linux"/>
