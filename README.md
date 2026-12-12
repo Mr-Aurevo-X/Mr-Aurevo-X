@@ -61,15 +61,18 @@ Gratuit · autant local que possible · sans compte.
 │   │   └── ⚡ <a href="https://github.com/Mr-Aurevo-X/SoftTunes">SoftTunes</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/SoftTunes?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>session prep + FPS HUD (not a booster)</i>
 │   ├── <b>privacy/</b>
 │   │   ├── 🖼️ <a href="https://github.com/Mr-Aurevo-X/PixClean">PixClean</a>          <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/PixClean?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>strip EXIF / GPS / XMP</i>
-│   │   └── ⚓ <a href="https://github.com/Mr-Aurevo-X/LocalDock">LocalDock</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/LocalDock?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>trust roots · scan · loopback</i>
-│   └── <b>monitoring/</b>
-│       └── 📊 <a href="https://github.com/Mr-Aurevo-X/Dashboard-Releases">Dashboard</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Dashboard-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>CPU · GPU · RAM · fans · storage · network</i>
+│   │   ├── ⚓ <a href="https://github.com/Mr-Aurevo-X/LocalDock">LocalDock</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/LocalDock?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>trust roots · scan · loopback</i>
+│   │   └── 🔐 <a href="https://github.com/Mr-Aurevo-X/LocalCrypt">LocalCrypt</a>        <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/LocalCrypt?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>encode · encrypt · vault (AES-256-GCM)</i>
+│   ├── <b>monitoring/</b>
+│   │   └── 📊 <a href="https://github.com/Mr-Aurevo-X/Dashboard">Dashboard</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Dashboard?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>CPU · GPU · RAM · fans · storage · network</i>
+│   └── <b>funny/</b>
+│       └── 🫧 <a href="https://github.com/Mr-Aurevo-X/VoidBlob">VoidBlob</a>          <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/VoidBlob?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>desktop pet that reacts to RAM · CPU · disk</i>
 └── <b>private/</b>
     ├── 🏆 AchievoX              🔒 <i>private</i>  <i>personal Steam achievement manager</i>
     ├── 🎞️ FrameScope            🔒 <i>private</i>  <i>game performance analyzer (PresentMon/ETW)</i>
-    ├── 📼 BlackBox              🔒 <i>private</i>  <i>flight recorder: what changed before a crash</i>
-    ├── 🔐 LocalCrypt            🔒 <i>private</i>  <i>encode · encrypt · vault (AES-256-GCM)</i>
-    └── 🫧 VoidBlob              🔒 <i>private</i>  <i>desktop pet that reacts to RAM · CPU · disk</i></pre>
+    └── 📼 BlackBox              🔒 <i>private</i>  <i>flight recorder: what changed before a crash</i></pre>
+
+<p align="center"><b>Open source · GPL-3.0</b></p>
 
 <a name="linux"></a>
 <img src="assets/banner-linux.svg" width="100%" alt="linux"/>
