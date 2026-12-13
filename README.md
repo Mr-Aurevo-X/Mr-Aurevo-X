@@ -66,7 +66,7 @@ Gratuit · autant local que possible · sans compte.
 │   ├── <b>monitoring/</b>
 │   │   └── 📊 <a href="https://github.com/Mr-Aurevo-X/Dashboard">Dashboard</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Dashboard?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>CPU · GPU · RAM · fans · storage · network</i>
 │   ├── <b>ai/</b>
-│   │   └── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>3D live view of what Claude Code agents do</i>
+│   │   └── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live 3D view of what your AI coding agents do</i>
 │   └── <b>funny/</b>
 │       └── 🫧 <a href="https://github.com/Mr-Aurevo-X/VoidBlob">VoidBlob</a>          <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/VoidBlob?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>desktop pet that reacts to RAM · CPU · disk</i>
 └── <b>private/</b>
@@ -110,7 +110,7 @@ Gratuit · autant local que possible · sans compte.
 │   ├── <b>finance/</b>
 │   │   └── 📊 <a href="https://github.com/Mr-Aurevo-X/linux-flatpak-releases">Crypto-Tracker</a>    <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/linux-flatpak-releases?style=flat-square&label=&color=0e7490&display_name=release" alt="release" align="top"/>  <i>local crypto watch — not an exchange</i>
 │   └── <b>ai/</b>
-│       └── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>3D live view of what Claude Code agents do</i>
+│       └── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live 3D view of what your AI coding agents do</i>
 └── <b>private/</b>
     └── 🔐 LocalCrypt            🔒 <i>private</i>  <i>encode · encrypt · vault (AES-256-GCM)</i></pre>
 
