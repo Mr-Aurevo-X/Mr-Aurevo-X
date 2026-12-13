@@ -103,7 +103,7 @@ def factory_svg() -> str:
   <text x="302" y="216" fill="{SOFT_C}" font-family="Consolas, monospace" font-size="11">SOFTTUNES| v2.0.0 public | session</text>
   <text x="302" y="232" fill="{SOFT_C}" font-family="Consolas, monospace" font-size="11">GCHANGELOG| v1.0.3 public | Steam notes</text>
   <text x="302" y="248" fill="{SOFT_C}" font-family="Consolas, monospace" font-size="11">FAKEVPS  | 1.0.0 final | public src</text>
-  <text x="302" y="264" fill="{SOFT_C}" font-family="Consolas, monospace" font-size="11">WIN      | 4 desktop .exe | PolyForm</text>
+  <text x="302" y="264" fill="{SOFT_C}" font-family="Consolas, monospace" font-size="11">WIN      | 4 desktop .exe | GPL-3.0</text>
   <text x="302" y="280" fill="{SOFT_C}" font-family="Consolas, monospace" font-size="11">LINUX    | 3 apps | binaries only</text>
 
   <line x1="302" y1="286" x2="786" y2="286" stroke="{STROKE_C}"/>
