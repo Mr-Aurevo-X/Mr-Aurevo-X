@@ -111,7 +111,8 @@ Gratuit · autant local que possible · sans compte.
 │   ├── <b>finance/</b>
 │   │   └── 📊 <a href="https://github.com/Mr-Aurevo-X/linux-flatpak-releases">Crypto-Tracker</a>    <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/linux-flatpak-releases?style=flat-square&label=&color=0e7490&display_name=release" alt="release" align="top"/>  <i>local crypto watch — not an exchange</i>
 │   └── <b>ai/</b>
-│       └── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live 3D view of AI coding agents (Claude Code + others)</i>
+│       ├── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live 3D view of AI coding agents (Claude Code + others)</i>
+│       └── 🧬 <a href="https://github.com/Mr-Aurevo-X/Memory-Core">Memory-Core</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live map of what your AI coding assistant remembers</i>
 └── <b>private/</b>
     └── 🔐 LocalCrypt            🔒 <i>private</i>  <i>encode · encrypt · vault (AES-256-GCM)</i></pre>
 
