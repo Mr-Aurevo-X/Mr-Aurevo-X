@@ -67,7 +67,8 @@ Gratuit · autant local que possible · sans compte.
 │   │   └── 📊 <a href="https://github.com/Mr-Aurevo-X/Dashboard">Dashboard</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Dashboard?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>CPU · GPU · RAM · fans · storage · network</i>
 │   ├── <b>ai/</b>
 │   │   ├── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live 3D view of AI coding agents (Claude Code + others)</i>
-│   │   └── 🧬 <a href="https://github.com/Mr-Aurevo-X/Memory-Core">Memory-Core</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live map of what your AI coding assistant remembers</i>
+│   │   ├── 🧬 <a href="https://github.com/Mr-Aurevo-X/Memory-Core">Memory-Core</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live map of what your AI coding assistant remembers</i>
+│   │   └── 🤖 <a href="https://github.com/Mr-Aurevo-X/AI-Interact">AI-Interact</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>final version of both: 3D memory brain · session faces · code checks</i>
 │   └── <b>funny/</b>
 │       └── 🫧 <a href="https://github.com/Mr-Aurevo-X/VoidBlob">VoidBlob</a>          <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/VoidBlob?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>desktop pet that reacts to RAM · CPU · disk</i>
 └── <b>private/</b>
