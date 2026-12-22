@@ -73,7 +73,8 @@ Gratuit · autant local que possible · sans compte.
 │   │   ├── <b>skills/</b>
 │   │   │   ├── 🔎 <a href="https://github.com/Mr-Aurevo-X/pc-blame">pc-blame</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>git blame for your PC: what changed before it broke</i>
 │   │   │   ├── 📋 <a href="https://github.com/Mr-Aurevo-X/agent-did-what">agent-did-what</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>what did your AI agent do to your PC? installs · files · pushes</i>
-│   │   │   └── 🤐 <a href="https://github.com/Mr-Aurevo-X/stop-asking-me">stop-asking-me</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>your AI keeps asking? turn your usual answers into rules</i>
+│   │   │   ├── 🤐 <a href="https://github.com/Mr-Aurevo-X/stop-asking-me">stop-asking-me</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>your AI keeps asking? turn your usual answers into rules</i>
+│   │   │   └── 💾 <a href="https://github.com/Mr-Aurevo-X/if-my-pc-dies">if-my-pc-dies</a>     <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>if your PC died tonight, what would you lose?</i>
 │   │   └── <b>plugins/</b>
 │   │       └── 🧰 <a href="https://github.com/Mr-Aurevo-X/agent-aftercare">agent-aftercare</a>   <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>six skills in one pack: receipts · loose ends · file recovery · privacy check</i>
 │   └── <b>funny/</b>
