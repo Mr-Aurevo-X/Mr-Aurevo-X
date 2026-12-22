@@ -70,10 +70,12 @@ Gratuit · autant local que possible · sans compte.
 │   │   ├── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live 3D view of AI coding agents (Claude Code + others)</i>
 │   │   ├── 🧬 <a href="https://github.com/Mr-Aurevo-X/Memory-Core">Memory-Core</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live map of what your AI coding assistant remembers</i>
 │   │   ├── 🤖 <a href="https://github.com/Mr-Aurevo-X/AI-Interact">AI-Interact</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>final version of both: 3D memory brain · session faces · code checks</i>
-│   │   ├── 🔎 <a href="https://github.com/Mr-Aurevo-X/pc-blame">pc-blame</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>git blame for your PC: what changed before it broke</i>
-│   │   ├── 📋 <a href="https://github.com/Mr-Aurevo-X/agent-did-what">agent-did-what</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>what did your AI agent do to your PC? installs · files · pushes</i>
-│   │   ├── 🤐 <a href="https://github.com/Mr-Aurevo-X/stop-asking-me">stop-asking-me</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>your AI keeps asking? turn your usual answers into rules</i>
-│   │   └── 🧰 <a href="https://github.com/Mr-Aurevo-X/agent-aftercare">agent-aftercare</a>   <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>all of these in one pack + loose ends · file recovery · privacy check</i>
+│   │   ├── <b>skills/</b>
+│   │   │   ├── 🔎 <a href="https://github.com/Mr-Aurevo-X/pc-blame">pc-blame</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>git blame for your PC: what changed before it broke</i>
+│   │   │   ├── 📋 <a href="https://github.com/Mr-Aurevo-X/agent-did-what">agent-did-what</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>what did your AI agent do to your PC? installs · files · pushes</i>
+│   │   │   └── 🤐 <a href="https://github.com/Mr-Aurevo-X/stop-asking-me">stop-asking-me</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>your AI keeps asking? turn your usual answers into rules</i>
+│   │   └── <b>plugins/</b>
+│   │       └── 🧰 <a href="https://github.com/Mr-Aurevo-X/agent-aftercare">agent-aftercare</a>   <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>six skills in one pack: receipts · loose ends · file recovery · privacy check</i>
 │   └── <b>funny/</b>
 │       ├── 🫧 <a href="https://github.com/Mr-Aurevo-X/VoidBlob">VoidBlob</a>          <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/VoidBlob?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>desktop pet that reacts to RAM · CPU · disk</i>
 │       └── 🌃 <a href="https://github.com/Mr-Aurevo-X/pidtown">Pidtown</a>           <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/pidtown?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>your PC as a live 3D city: every program is a building</i>
@@ -121,9 +123,11 @@ Gratuit · autant local que possible · sans compte.
 │       ├── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live 3D view of AI coding agents (Claude Code + others)</i>
 │       ├── 🧬 <a href="https://github.com/Mr-Aurevo-X/Memory-Core">Memory-Core</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live map of what your AI coding assistant remembers</i>
 │       ├── 🤖 <a href="https://github.com/Mr-Aurevo-X/AI-Interact#linux-and-macos">AI-Interact</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>final version of both · Linux port via AI prompts</i>
-│       ├── 📋 <a href="https://github.com/Mr-Aurevo-X/agent-did-what">agent-did-what</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>what did your AI agent do to your PC? installs · files · pushes</i>
-│       ├── 🤐 <a href="https://github.com/Mr-Aurevo-X/stop-asking-me">stop-asking-me</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>your AI keeps asking? turn your usual answers into rules</i>
-│       └── 🧰 <a href="https://github.com/Mr-Aurevo-X/agent-aftercare">agent-aftercare</a>   <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>all of these in one pack + loose ends · file recovery · privacy check</i>
+│       ├── <b>skills/</b>
+│       │   ├── 📋 <a href="https://github.com/Mr-Aurevo-X/agent-did-what">agent-did-what</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>what did your AI agent do to your PC? installs · files · pushes</i>
+│       │   └── 🤐 <a href="https://github.com/Mr-Aurevo-X/stop-asking-me">stop-asking-me</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>your AI keeps asking? turn your usual answers into rules</i>
+│       └── <b>plugins/</b>
+│           └── 🧰 <a href="https://github.com/Mr-Aurevo-X/agent-aftercare">agent-aftercare</a>   <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>six skills in one pack: receipts · loose ends · file recovery · privacy check</i>
 └── <b>private/</b>
     └── 🔐 LocalCrypt            🔒 <i>private</i>  <i>encode · encrypt · vault (AES-256-GCM)</i></pre>
 
