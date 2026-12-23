@@ -2,7 +2,7 @@
 
 # `>_ mr-aurevo-x@workshop:~`
 
-<a href="https://mr-aurevo-x.github.io"><img src="https://img.shields.io/badge/Catalogue-0e7490?style=for-the-badge&logo=githubpages&logoColor=white" alt="Catalogue"/></a>
+<a href="https://mr-aurevo-x.github.io"><img src="https://img.shields.io/badge/Museum-0e7490?style=for-the-badge&logo=githubpages&logoColor=white" alt="Museum"/></a>
 <a href="https://github.com/Mr-Aurevo-X#user-content-windows"><img src="https://img.shields.io/badge/Windows-0e7490?style=for-the-badge" alt="Windows"/></a>
 <a href="https://github.com/Mr-Aurevo-X#user-content-linux"><img src="https://img.shields.io/badge/Linux-0e7490?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/></a>
 <a href="https://github.com/Mr-Aurevo-X#user-content-support"><img src="https://img.shields.io/badge/Donate-f7931a?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Crypto donations"/></a>
@@ -34,7 +34,17 @@ Gratuit · autant local que possible · sans compte.
 
 <pre>[17:40] -!- <b>visitor</b> has joined <b>#workshop</b>
 [17:40] -!- Topic: free · local · no account · AI-built, human-tested
-[17:40] -!- <b>Mr-Aurevo-X</b> is op on #workshop</pre>
+[17:40] -!- <b>Mr-Aurevo-X</b> is op on #workshop
+[17:40] &lt;<b>visitor</b>&gt; !museum
+[17:40] &lt;<b>Mr-Aurevo-X</b>&gt; doors are open, pick one ↓</pre>
+
+<div align="center">
+
+<a href="https://mr-aurevo-x.github.io"><img src="assets/museum-visit.webp" width="800" alt="A walk through the museum: the entrance hall, its paintings, then the Windows room"/></a>
+
+<sub>🏛️ Every tool hangs in a 3D museum · <a href="https://mr-aurevo-x.github.io"><b>visit it</b></a> · <i>Tous les outils, exposés dans un musée 3D</i></sub>
+
+</div>
 
 <img src="assets/banner-windows.svg" width="100%" alt="windows"/>
 
@@ -69,7 +79,7 @@ Gratuit · autant local que possible · sans compte.
 │   ├── <b>ai/</b>
 │   │   ├── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live 3D view of AI coding agents (Claude Code + others)</i>
 │   │   ├── 🧬 <a href="https://github.com/Mr-Aurevo-X/Memory-Core">Memory-Core</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live map of what your AI coding assistant remembers</i>
-│   │   ├── 🤖 <a href="https://github.com/Mr-Aurevo-X/AI-Interact">AI-Interact</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>final version of both: 3D memory brain · session faces · code checks</i>
+│   │   ├── 🤖 <a href="https://github.com/Mr-Aurevo-X/AI-Interact">AI-Interact</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>AI-Brain + Memory-Core in one: 3D memory brain · session faces · code checks</i>
 │   │   ├── <b>skills/</b>
 │   │   │   ├── 🔎 <a href="https://github.com/Mr-Aurevo-X/pc-blame">pc-blame</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>git blame for your PC: what changed before it broke</i>
 │   │   │   ├── 📋 <a href="https://github.com/Mr-Aurevo-X/agent-did-what">agent-did-what</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>what did your AI agent do to your PC? installs · files · pushes</i>
@@ -123,7 +133,7 @@ Gratuit · autant local que possible · sans compte.
 │   └── <b>ai/</b>
 │       ├── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live 3D view of AI coding agents (Claude Code + others)</i>
 │       ├── 🧬 <a href="https://github.com/Mr-Aurevo-X/Memory-Core">Memory-Core</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live map of what your AI coding assistant remembers</i>
-│       ├── 🤖 <a href="https://github.com/Mr-Aurevo-X/AI-Interact#linux-and-macos">AI-Interact</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>final version of both · Linux port via AI prompts</i>
+│       ├── 🤖 <a href="https://github.com/Mr-Aurevo-X/AI-Interact#linux-and-macos">AI-Interact</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>AI-Brain + Memory-Core in one · Linux port via AI prompts</i>
 │       ├── <b>skills/</b>
 │       │   ├── 📋 <a href="https://github.com/Mr-Aurevo-X/agent-did-what">agent-did-what</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>what did your AI agent do to your PC? installs · files · pushes</i>
 │       │   └── 🤐 <a href="https://github.com/Mr-Aurevo-X/stop-asking-me">stop-asking-me</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>your AI keeps asking? turn your usual answers into rules</i>
@@ -172,7 +182,7 @@ Gratuit · autant local que possible · sans compte.
 [17:42] &lt;<b>Mr-Aurevo-X</b>&gt; not required.
 [17:43] -!- <b>visitor</b> has quit (going to download something)</pre>
 
-<sub>21 public tools · 9 private projects · no telemetry · no account</sub>
+<sub>49 public tools · 11 private projects · no telemetry · no account</sub>
 
 ---
 
@@ -267,7 +277,7 @@ Copie l’adresse depuis le tableau — **jamais** depuis une capture d’écran
 
 <div align="center">
 
-[![Catalogue](https://img.shields.io/badge/Catalogue-0e7490?style=for-the-badge&logo=githubpages&logoColor=white)](https://mr-aurevo-x.github.io)
+[![Museum](https://img.shields.io/badge/Museum-0e7490?style=for-the-badge&logo=githubpages&logoColor=white)](https://mr-aurevo-x.github.io)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/406891052516114442)
 [![Donate](https://img.shields.io/badge/Donate-f7931a?style=for-the-badge&logo=bitcoin&logoColor=white)](https://github.com/Mr-Aurevo-X#user-content-support)
 
