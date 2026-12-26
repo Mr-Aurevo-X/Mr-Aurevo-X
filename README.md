@@ -80,6 +80,7 @@ Gratuit · autant local que possible · sans compte.
 │   │   ├── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live 3D view of AI coding agents (Claude Code + others)</i>
 │   │   ├── 🧬 <a href="https://github.com/Mr-Aurevo-X/Memory-Core">Memory-Core</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live map of what your AI coding assistant remembers</i>
 │   │   ├── 🤖 <a href="https://github.com/Mr-Aurevo-X/AI-Interact">AI-Interact</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>AI-Brain + Memory-Core in one: 3D memory brain · session faces · code checks</i>
+│   │   ├── 🎙️ <a href="https://github.com/Mr-Aurevo-X/describe-a-voice">describe-a-voice</a>  <img src="https://img.shields.io/badge/guide-0e7490?style=flat-square" alt="guide" align="top"/>  <i>describe a voice, get it, make it speak offline: one README for your AI</i>
 │   │   ├── <b>skills/</b>
 │   │   │   ├── 🔎 <a href="https://github.com/Mr-Aurevo-X/pc-blame">pc-blame</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>git blame for your PC: what changed before it broke</i>
 │   │   │   ├── 📋 <a href="https://github.com/Mr-Aurevo-X/agent-did-what">agent-did-what</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>what did your AI agent do to your PC? installs · files · pushes</i>
@@ -182,7 +183,7 @@ Gratuit · autant local que possible · sans compte.
 [17:42] &lt;<b>Mr-Aurevo-X</b>&gt; not required.
 [17:43] -!- <b>visitor</b> has quit (going to download something)</pre>
 
-<sub>49 public tools · 11 private projects · no telemetry · no account</sub>
+<sub>50 public tools · 11 private projects · no telemetry · no account</sub>
 
 ---
 
