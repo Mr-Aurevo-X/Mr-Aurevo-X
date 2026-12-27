@@ -69,7 +69,7 @@ Gratuit · autant local que possible · sans compte.
 <img src="assets/banner-linux.svg" width="100%" alt="linux"/>
 
 <pre>[17:41] &lt;<b>visitor</b>&gt; !tree linux
-[17:41] &lt;<b>Mr-Aurevo-X</b>&gt; the Linux apps moved: 18 apps at <a href="https://github.com/MrAurevo#user-content-apps">MrAurevo</a>
+[17:41] &lt;<b>Mr-Aurevo-X</b>&gt; the Linux apps moved: 18 apps at <a href="https://github.com/MrAurevo#user-content-linux">MrAurevo</a>
 [17:41] &lt;<b>Mr-Aurevo-X</b>&gt; still here ↓
 
 <b>linux/</b>
