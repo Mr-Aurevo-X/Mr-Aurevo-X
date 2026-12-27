@@ -1,9 +1,20 @@
 <div align="center">
 
+<a href="https://mraurevo.com"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/banner.jpg" width="100%" alt="Mr-Aurevo. Free apps for Windows and Linux. Made with AI, tested by a human."/></a>
+
+<b>🏠 The Windows apps have a new home</b> · <i>Les apps Windows ont une nouvelle maison</i>
+
+<a href="https://mraurevo.com"><img src="https://img.shields.io/badge/Website-mraurevo.com-c62828?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: mraurevo.com"/></a>
+<a href="https://github.com/MrAurevo"><img src="https://img.shields.io/badge/GitHub-MrAurevo-c62828?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: MrAurevo organisation"/></a>
+
+</div>
+
+---
+
+<div align="center">
+
 # `>_ mr-aurevo-x@workshop:~`
 
-<a href="https://mraurevo.com"><img src="https://img.shields.io/badge/mraurevo.com-c62828?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: mraurevo.com"/></a>
-<a href="https://github.com/MrAurevo"><img src="https://img.shields.io/badge/MrAurevo-c62828?style=for-the-badge&logo=github&logoColor=white" alt="MrAurevo organisation"/></a>
 <a href="https://github.com/Mr-Aurevo-X#user-content-windows"><img src="https://img.shields.io/badge/Windows-0e7490?style=for-the-badge" alt="Windows"/></a>
 <a href="https://github.com/Mr-Aurevo-X#user-content-linux"><img src="https://img.shields.io/badge/Linux-0e7490?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/></a>
 <a href="https://github.com/Mr-Aurevo-X#user-content-support"><img src="https://img.shields.io/badge/Donate-f7931a?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Crypto donations"/></a>
@@ -35,17 +46,7 @@ Gratuit · autant local que possible · sans compte.
 
 <pre>[17:40] -!- <b>visitor</b> has joined <b>#workshop</b>
 [17:40] -!- Topic: free · local · no account · AI-built, human-tested
-[17:40] -!- <b>Mr-Aurevo-X</b> is op on #workshop
-[17:40] &lt;<b>visitor</b>&gt; !home
-[17:40] &lt;<b>Mr-Aurevo-X</b>&gt; the Windows apps now live in the MrAurevo organisation ↓</pre>
-
-<div align="center">
-
-<a href="https://github.com/MrAurevo"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/banner.jpg" width="100%" alt="Mr-Aurevo. Free apps for Windows and Linux. Made with AI, tested by a human."/></a>
-
-<sub>🏠 New home of the apps: <a href="https://github.com/MrAurevo"><b>github.com/MrAurevo</b></a> · <a href="https://mraurevo.com"><b>mraurevo.com</b></a> · <i>La nouvelle maison des apps</i></sub>
-
-</div>
+[17:40] -!- <b>Mr-Aurevo-X</b> is op on #workshop</pre>
 
 <img src="assets/banner-windows.svg" width="100%" alt="windows"/>
 
