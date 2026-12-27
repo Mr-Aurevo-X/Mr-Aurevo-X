@@ -78,13 +78,7 @@ Gratuit · autant local que possible · sans compte.
 │   │   └── 📊 <a href="https://github.com/Mr-Aurevo-X/linux-flatpak-releases">Crypto-Tracker</a>    <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/linux-flatpak-releases?style=flat-square&label=&color=0e7490&display_name=release" alt="release" align="top"/>  <i>local crypto watch — not an exchange</i>
 │   └── <b>ai/</b>
 │       ├── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live 3D view of AI coding agents (Claude Code + others)</i>
-│       ├── 🧬 <a href="https://github.com/Mr-Aurevo-X/Memory-Core">Memory-Core</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live map of what your AI coding assistant remembers</i>
-│       ├── 🤖 <a href="https://github.com/MrAurevo/AI-Interact#linux-and-macos">AI-Interact</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>AI-Brain + Memory-Core in one · Linux port via AI prompts</i>
-│       ├── <b>skills/</b>
-│       │   ├── 📋 <a href="https://github.com/MrAurevo/agent-did-what">agent-did-what</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>what did your AI agent do to your PC? installs · files · pushes</i>
-│       │   └── 🤐 <a href="https://github.com/MrAurevo/stop-asking-me">stop-asking-me</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>your AI keeps asking? turn your usual answers into rules</i>
-│       └── <b>plugins/</b>
-│           └── 🧰 <a href="https://github.com/MrAurevo/agent-aftercare">agent-aftercare</a>   <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>six skills in one pack: receipts · loose ends · file recovery · privacy check</i>
+│       └── 🧬 <a href="https://github.com/Mr-Aurevo-X/Memory-Core">Memory-Core</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live map of what your AI coding assistant remembers</i>
 └── <b>private/</b>
     └── 🔐 LocalCrypt            🔒 <i>private</i>  <i>encode · encrypt · vault (AES-256-GCM)</i></pre>
 
@@ -117,7 +111,7 @@ Gratuit · autant local que possible · sans compte.
 [17:42] &lt;<b>Mr-Aurevo-X</b>&gt; not required.
 [17:43] -!- <b>visitor</b> has quit (going to download something)</pre>
 
-<sub>22 public tools here · 29 at <a href="https://github.com/MrAurevo">MrAurevo</a> · 11 private projects · no telemetry · no account</sub>
+<sub>3 public tools here · 48 at <a href="https://github.com/MrAurevo">MrAurevo</a> · 11 private projects · no telemetry · no account</sub>
 
 ---
 
