@@ -72,7 +72,7 @@ Gratuit · autant local que possible · sans compte.
 │   ├── <b>gaming/</b>
 │   │   └── ⚡ <a href="https://github.com/Mr-Aurevo-X/SoftTunes">SoftTunes</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/SoftTunes?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>session prep + FPS HUD (not a booster)</i>
 │   ├── <b>privacy/</b>
-│   │   ├── 🖼️ <a href="https://github.com/Mr-Aurevo-X/PixClean">PixClean</a>          <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/PixClean?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>strip EXIF / GPS / XMP</i>
+│   │   ├── 🖼️ <a href="https://github.com/MrAurevo/PixClean">PixClean</a>          <img src="https://img.shields.io/github/v/release/MrAurevo/PixClean?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>strip EXIF / GPS / XMP</i>
 │   │   ├── ⚓ <a href="https://github.com/Mr-Aurevo-X/LocalDock">LocalDock</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/LocalDock?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>trust roots · scan · loopback</i>
 │   │   ├── 🐤 <a href="https://github.com/MrAurevo/Canary">Canary</a>            <img src="https://img.shields.io/github/v/release/MrAurevo/Canary?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>bait files that catch ransomware early</i>
 │   │   └── 🔐 <a href="https://github.com/Mr-Aurevo-X/LocalCrypt">LocalCrypt</a>        <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/LocalCrypt?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>encode · encrypt · vault (AES-256-GCM)</i>
