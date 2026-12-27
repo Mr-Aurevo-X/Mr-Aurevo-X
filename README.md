@@ -37,7 +37,7 @@ Gratuit · autant local que possible · sans compte.
 [17:40] -!- Topic: free · local · no account · AI-built, human-tested
 [17:40] -!- <b>Mr-Aurevo-X</b> is op on #workshop
 [17:40] &lt;<b>visitor</b>&gt; !home
-[17:40] &lt;<b>Mr-Aurevo-X</b>&gt; the apps are moving to the MrAurevo organisation ↓</pre>
+[17:40] &lt;<b>Mr-Aurevo-X</b>&gt; the Windows apps now live in the MrAurevo organisation ↓</pre>
 
 <div align="center">
 
@@ -50,49 +50,13 @@ Gratuit · autant local que possible · sans compte.
 <img src="assets/banner-windows.svg" width="100%" alt="windows"/>
 
 <pre>[17:40] &lt;<b>visitor</b>&gt; !tree windows
-[17:40] &lt;<b>Mr-Aurevo-X</b>&gt; here you go ↓
+[17:40] &lt;<b>Mr-Aurevo-X</b>&gt; the Windows apps moved: 29 projects at <a href="https://github.com/MrAurevo#user-content-apps">MrAurevo</a>
+[17:40] &lt;<b>Mr-Aurevo-X</b>&gt; still here ↓
 
 <b>windows/</b>
-├── <b>hubs/</b>
-│   ├── 💻 <a href="https://github.com/MrAurevo/Hub-Systeme">Système</a>               <img src="https://img.shields.io/github/v/release/MrAurevo/Hub-Systeme?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>cleanup · RAM · processes · uninstall</i>
-│   ├── 📡 <a href="https://github.com/MrAurevo/Hub-Reseau">Réseau</a>                <img src="https://img.shields.io/github/v/release/MrAurevo/Hub-Reseau?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>adapters · map · traffic · Wi‑Fi</i>
-│   ├── 🛡️ <a href="https://github.com/MrAurevo/Hub-Securite">Sécurité</a>              <img src="https://img.shields.io/github/v/release/MrAurevo/Hub-Securite?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>FileGuard · CertView · RepoRadar · WinAudit</i>
-│   └── 🧰 <a href="https://github.com/MrAurevo/Hub-Utilitaires">Utilitaires</a>           <img src="https://img.shields.io/github/v/release/MrAurevo/Hub-Utilitaires?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>UtilKit + MediaKit</i>
-├── <b>standalones/</b>
-│   ├── <b>utils/</b>
-│   │   ├── 📱 <a href="https://github.com/MrAurevo/QrTools">QrTools</a>           <img src="https://img.shields.io/github/v/release/MrAurevo/QrTools?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>simple + batch QR</i>
-│   │   ├── 📐 <a href="https://github.com/MrAurevo/UnitConvert">UnitConvert</a>       <img src="https://img.shields.io/github/v/release/MrAurevo/UnitConvert?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>units + currencies (ECB + offline cache)</i>
-│   │   ├── ⏱️ <a href="https://github.com/MrAurevo/TimeTools">TimeTools</a>         <img src="https://img.shields.io/github/v/release/MrAurevo/TimeTools?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>timestamps · stopwatch · Pomodoro</i>
-│   │   └── 🧾 <a href="https://github.com/MrAurevo/install-receipt">Install Receipt</a>   <img src="https://img.shields.io/github/v/release/MrAurevo/install-receipt?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>a receipt of what every install really added</i>
-│   ├── <b>news/</b>
-│   │   ├── 🪙 <a href="https://github.com/MrAurevo/CryptoView-Releases">CryptoView</a>        <img src="https://img.shields.io/github/v/release/MrAurevo/CryptoView-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>crypto news · prices · bubbles · research</i>
-│   │   ├── 📰 <a href="https://github.com/MrAurevo/GamingView-Releases">GamingView</a>        <img src="https://img.shields.io/github/v/release/MrAurevo/GamingView-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>news digest: gaming · AI · IT · industry</i>
-│   │   ├── 🗞️ <a href="https://github.com/MrAurevo/PluriView-Releases">PluriView</a>         <img src="https://img.shields.io/github/v/release/MrAurevo/PluriView-Releases?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>local news reader: BE · FR · LU · EU · world</i>
-│   │   └── 📋 <a href="https://github.com/MrAurevo/GameChangelog">GameChangelog</a>     <img src="https://img.shields.io/github/v/release/MrAurevo/GameChangelog?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>Steam patch notes</i>
-│   ├── <b>gaming/</b>
-│   │   └── ⚡ <a href="https://github.com/MrAurevo/SoftTunes">SoftTunes</a>         <img src="https://img.shields.io/github/v/release/MrAurevo/SoftTunes?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>session prep + FPS HUD (not a booster)</i>
-│   ├── <b>privacy/</b>
-│   │   ├── 🖼️ <a href="https://github.com/MrAurevo/PixClean">PixClean</a>          <img src="https://img.shields.io/github/v/release/MrAurevo/PixClean?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>strip EXIF / GPS / XMP</i>
-│   │   ├── ⚓ <a href="https://github.com/MrAurevo/LocalDock">LocalDock</a>         <img src="https://img.shields.io/github/v/release/MrAurevo/LocalDock?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>trust roots · scan · loopback</i>
-│   │   ├── 🐤 <a href="https://github.com/MrAurevo/Canary">Canary</a>            <img src="https://img.shields.io/github/v/release/MrAurevo/Canary?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>bait files that catch ransomware early</i>
-│   │   └── 🔐 <a href="https://github.com/MrAurevo/LocalCrypt">LocalCrypt</a>        <img src="https://img.shields.io/github/v/release/MrAurevo/LocalCrypt?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>encode · encrypt · vault (AES-256-GCM)</i>
-│   ├── <b>monitoring/</b>
-│   │   └── 📊 <a href="https://github.com/MrAurevo/Dashboard">Dashboard</a>         <img src="https://img.shields.io/github/v/release/MrAurevo/Dashboard?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>CPU · GPU · RAM · fans · storage · network</i>
-│   ├── <b>ai/</b>
-│   │   ├── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live 3D view of AI coding agents (Claude Code + others)</i>
-│   │   ├── 🧬 <a href="https://github.com/Mr-Aurevo-X/Memory-Core">Memory-Core</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live map of what your AI coding assistant remembers</i>
-│   │   ├── 🤖 <a href="https://github.com/MrAurevo/AI-Interact">AI-Interact</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>AI-Brain + Memory-Core in one: 3D memory brain · session faces · code checks</i>
-│   │   ├── 🎙️ <a href="https://github.com/MrAurevo/describe-a-voice">describe-a-voice</a>  <img src="https://img.shields.io/badge/guide-0e7490?style=flat-square" alt="guide" align="top"/>  <i>describe a voice, get it, make it speak offline: one README for your AI</i>
-│   │   ├── <b>skills/</b>
-│   │   │   ├── 🔎 <a href="https://github.com/MrAurevo/pc-blame">pc-blame</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>git blame for your PC: what changed before it broke</i>
-│   │   │   ├── 📋 <a href="https://github.com/MrAurevo/agent-did-what">agent-did-what</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>what did your AI agent do to your PC? installs · files · pushes</i>
-│   │   │   ├── 🤐 <a href="https://github.com/MrAurevo/stop-asking-me">stop-asking-me</a>    <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>your AI keeps asking? turn your usual answers into rules</i>
-│   │   │   └── 💾 <a href="https://github.com/MrAurevo/if-my-pc-dies">if-my-pc-dies</a>     <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>if your PC died tonight, what would you lose?</i>
-│   │   └── <b>plugins/</b>
-│   │       └── 🧰 <a href="https://github.com/MrAurevo/agent-aftercare">agent-aftercare</a>   <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>six skills in one pack: receipts · loose ends · file recovery · privacy check</i>
-│   └── <b>funny/</b>
-│       ├── 🫧 <a href="https://github.com/MrAurevo/VoidBlob">VoidBlob</a>          <img src="https://img.shields.io/github/v/release/MrAurevo/VoidBlob?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>desktop pet that reacts to RAM · CPU · disk</i>
-│       └── 🌃 <a href="https://github.com/MrAurevo/pidtown">Pidtown</a>           <img src="https://img.shields.io/github/v/release/MrAurevo/pidtown?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>your PC as a live 3D city: every program is a building</i>
+├── <b>ai/</b>
+│   ├── 🧠 <a href="https://github.com/Mr-Aurevo-X/ai-brain-visualizer">AI-Brain</a>          <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live 3D view of AI coding agents (Claude Code + others)</i>
+│   └── 🧬 <a href="https://github.com/Mr-Aurevo-X/Memory-Core">Memory-Core</a>       <img src="https://img.shields.io/badge/source-0e7490?style=flat-square" alt="source" align="top"/>  <i>live map of what your AI coding assistant remembers</i>
 └── <b>private/</b>
     ├── 🏆 AchievoX              🔒 <i>private</i>  <i>personal Steam achievement manager</i>
     ├── 🎞️ FrameScope            🔒 <i>private</i>  <i>game performance analyzer (PresentMon/ETW)</i>
@@ -185,7 +149,7 @@ Gratuit · autant local que possible · sans compte.
 [17:42] &lt;<b>Mr-Aurevo-X</b>&gt; not required.
 [17:43] -!- <b>visitor</b> has quit (going to download something)</pre>
 
-<sub>51 public tools · 11 private projects · no telemetry · no account</sub>
+<sub>22 public tools here · 29 at <a href="https://github.com/MrAurevo">MrAurevo</a> · 11 private projects · no telemetry · no account</sub>
 
 ---
 
