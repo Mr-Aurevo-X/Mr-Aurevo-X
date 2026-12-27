@@ -60,7 +60,7 @@ Gratuit · autant local que possible · sans compte.
 │   └── 🧰 <a href="https://github.com/Mr-Aurevo-X/Hub-Utilitaires">Utilitaires</a>           <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Hub-Utilitaires?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>UtilKit + MediaKit</i>
 ├── <b>standalones/</b>
 │   ├── <b>utils/</b>
-│   │   ├── 📱 <a href="https://github.com/Mr-Aurevo-X/QrTools">QrTools</a>           <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/QrTools?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>simple + batch QR</i>
+│   │   ├── 📱 <a href="https://github.com/MrAurevo/QrTools">QrTools</a>           <img src="https://img.shields.io/github/v/release/MrAurevo/QrTools?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>simple + batch QR</i>
 │   │   ├── 📐 <a href="https://github.com/MrAurevo/UnitConvert">UnitConvert</a>       <img src="https://img.shields.io/github/v/release/MrAurevo/UnitConvert?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>units + currencies (ECB + offline cache)</i>
 │   │   ├── ⏱️ <a href="https://github.com/Mr-Aurevo-X/TimeTools">TimeTools</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/TimeTools?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>timestamps · stopwatch · Pomodoro</i>
 │   │   └── 🧾 <a href="https://github.com/Mr-Aurevo-X/install-receipt">Install Receipt</a>   <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/install-receipt?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>a receipt of what every install really added</i>
