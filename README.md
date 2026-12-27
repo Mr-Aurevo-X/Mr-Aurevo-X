@@ -2,7 +2,8 @@
 
 # `>_ mr-aurevo-x@workshop:~`
 
-<a href="https://mr-aurevo-x.github.io"><img src="https://img.shields.io/badge/Museum-0e7490?style=for-the-badge&logo=githubpages&logoColor=white" alt="Museum"/></a>
+<a href="https://mraurevo.com"><img src="https://img.shields.io/badge/mraurevo.com-c62828?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: mraurevo.com"/></a>
+<a href="https://github.com/MrAurevo"><img src="https://img.shields.io/badge/MrAurevo-c62828?style=for-the-badge&logo=github&logoColor=white" alt="MrAurevo organisation"/></a>
 <a href="https://github.com/Mr-Aurevo-X#user-content-windows"><img src="https://img.shields.io/badge/Windows-0e7490?style=for-the-badge" alt="Windows"/></a>
 <a href="https://github.com/Mr-Aurevo-X#user-content-linux"><img src="https://img.shields.io/badge/Linux-0e7490?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/></a>
 <a href="https://github.com/Mr-Aurevo-X#user-content-support"><img src="https://img.shields.io/badge/Donate-f7931a?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Crypto donations"/></a>
@@ -30,19 +31,19 @@ Gratuit · autant local que possible · sans compte.
 
 <h2 id="windows">💬 <code>#workshop</code></h2>
 
-<div align="center"><a href="https://mr-aurevo-x.github.io"><img src="assets/workshop-terminal.svg" width="100%" alt="workshop terminal"/></a></div>
+<div align="center"><a href="https://mraurevo.com"><img src="assets/workshop-terminal.svg" width="100%" alt="workshop terminal"/></a></div>
 
 <pre>[17:40] -!- <b>visitor</b> has joined <b>#workshop</b>
 [17:40] -!- Topic: free · local · no account · AI-built, human-tested
 [17:40] -!- <b>Mr-Aurevo-X</b> is op on #workshop
-[17:40] &lt;<b>visitor</b>&gt; !museum
-[17:40] &lt;<b>Mr-Aurevo-X</b>&gt; doors are open, pick one ↓</pre>
+[17:40] &lt;<b>visitor</b>&gt; !home
+[17:40] &lt;<b>Mr-Aurevo-X</b>&gt; the apps are moving to the MrAurevo organisation ↓</pre>
 
 <div align="center">
 
-<a href="https://mr-aurevo-x.github.io"><img src="assets/museum-visit.webp" width="800" alt="A walk through the museum: the entrance hall, its paintings, then the Windows room"/></a>
+<a href="https://github.com/MrAurevo"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/banner.jpg" width="100%" alt="Mr-Aurevo. Free apps for Windows and Linux. Made with AI, tested by a human."/></a>
 
-<sub>🏛️ Every tool hangs in a 3D museum · <a href="https://mr-aurevo-x.github.io"><b>visit it</b></a> · <i>Tous les outils, exposés dans un musée 3D</i></sub>
+<sub>🏠 New home of the apps: <a href="https://github.com/MrAurevo"><b>github.com/MrAurevo</b></a> · <a href="https://mraurevo.com"><b>mraurevo.com</b></a> · <i>La nouvelle maison des apps</i></sub>
 
 </div>
 
@@ -60,7 +61,7 @@ Gratuit · autant local que possible · sans compte.
 ├── <b>standalones/</b>
 │   ├── <b>utils/</b>
 │   │   ├── 📱 <a href="https://github.com/Mr-Aurevo-X/QrTools">QrTools</a>           <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/QrTools?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>simple + batch QR</i>
-│   │   ├── 📐 <a href="https://github.com/Mr-Aurevo-X/UnitConvert">UnitConvert</a>       <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/UnitConvert?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>units + currencies (ECB + offline cache)</i>
+│   │   ├── 📐 <a href="https://github.com/MrAurevo/UnitConvert">UnitConvert</a>       <img src="https://img.shields.io/github/v/release/MrAurevo/UnitConvert?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>units + currencies (ECB + offline cache)</i>
 │   │   ├── ⏱️ <a href="https://github.com/Mr-Aurevo-X/TimeTools">TimeTools</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/TimeTools?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>timestamps · stopwatch · Pomodoro</i>
 │   │   └── 🧾 <a href="https://github.com/Mr-Aurevo-X/install-receipt">Install Receipt</a>   <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/install-receipt?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>a receipt of what every install really added</i>
 │   ├── <b>news/</b>
@@ -184,7 +185,7 @@ Gratuit · autant local que possible · sans compte.
 [17:42] &lt;<b>Mr-Aurevo-X</b>&gt; not required.
 [17:43] -!- <b>visitor</b> has quit (going to download something)</pre>
 
-<sub>50 public tools · 11 private projects · no telemetry · no account</sub>
+<sub>51 public tools · 11 private projects · no telemetry · no account</sub>
 
 ---
 
@@ -279,7 +280,8 @@ Copie l’adresse depuis le tableau — **jamais** depuis une capture d’écran
 
 <div align="center">
 
-[![Museum](https://img.shields.io/badge/Museum-0e7490?style=for-the-badge&logo=githubpages&logoColor=white)](https://mr-aurevo-x.github.io)
+[![Website](https://img.shields.io/badge/mraurevo.com-c62828?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mraurevo.com)
+[![MrAurevo](https://img.shields.io/badge/MrAurevo-c62828?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MrAurevo)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/406891052516114442)
 [![Donate](https://img.shields.io/badge/Donate-f7931a?style=for-the-badge&logo=bitcoin&logoColor=white)](https://github.com/Mr-Aurevo-X#user-content-support)
 
