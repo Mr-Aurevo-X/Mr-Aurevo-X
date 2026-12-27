@@ -73,6 +73,7 @@ Gratuit · autant local que possible · sans compte.
 │   ├── <b>privacy/</b>
 │   │   ├── 🖼️ <a href="https://github.com/Mr-Aurevo-X/PixClean">PixClean</a>          <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/PixClean?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>strip EXIF / GPS / XMP</i>
 │   │   ├── ⚓ <a href="https://github.com/Mr-Aurevo-X/LocalDock">LocalDock</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/LocalDock?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>trust roots · scan · loopback</i>
+│   │   ├── 🐤 <a href="https://github.com/MrAurevo/Canary">Canary</a>            <img src="https://img.shields.io/github/v/release/MrAurevo/Canary?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>bait files that catch ransomware early</i>
 │   │   └── 🔐 <a href="https://github.com/Mr-Aurevo-X/LocalCrypt">LocalCrypt</a>        <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/LocalCrypt?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>encode · encrypt · vault (AES-256-GCM)</i>
 │   ├── <b>monitoring/</b>
 │   │   └── 📊 <a href="https://github.com/Mr-Aurevo-X/Dashboard">Dashboard</a>         <img src="https://img.shields.io/github/v/release/Mr-Aurevo-X/Dashboard?style=flat-square&label=&color=0e7490" alt="release" align="top"/>  <i>CPU · GPU · RAM · fans · storage · network</i>
