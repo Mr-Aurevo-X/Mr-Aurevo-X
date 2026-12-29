@@ -1,6 +1,8 @@
 <p align="center"><a href="https://mraurevo.com"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/banner.webp" width="100%" alt="Mr-Aurevo. Free apps for Windows and Linux. Made with AI, tested by a human."></a></p>
 
-<p align="center"><b><a href="https://github.com/Mr-Aurevo-X#user-content-ai">AI</a> · <a href="https://github.com/Mr-Aurevo-X#user-content-windows">Windows</a> · <a href="https://github.com/Mr-Aurevo-X#user-content-linux">Linux</a> · <a href="https://github.com/Mr-Aurevo-X#user-content-self-hosted">Self-hosted</a> · <a href="https://github.com/Mr-Aurevo-X#user-content-private">Private</a></b></p>
+<!-- menu -->
+<p align="center"><a href="https://github.com/Mr-Aurevo-X#user-content-ai"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/tree/menu-ai.svg" width="150" alt="AI"></a><a href="https://github.com/Mr-Aurevo-X#user-content-windows"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/tree/menu-windows.svg" width="150" alt="Windows"></a><a href="https://github.com/Mr-Aurevo-X#user-content-linux"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/tree/menu-linux.svg" width="150" alt="Linux"></a><a href="https://github.com/Mr-Aurevo-X#user-content-self-hosted"><img src="https://raw.githubusercontent.com/MrAurevo/.github/main/profile/img/tree/menu-self-hosted.svg" width="150" alt="Self-hosted"></a><a href="https://github.com/Mr-Aurevo-X#user-content-private"><img src="https://raw.githubusercontent.com/Mr-Aurevo-X/Mr-Aurevo-X/main/assets/tree/menu-private.svg" width="150" alt="Private"></a></p>
+<!-- /menu -->
 
 <!-- tree -->
 

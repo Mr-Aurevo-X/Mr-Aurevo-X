@@ -71,7 +71,8 @@ if len(own) != 2:
     raise SystemExit(f"{MARK} is missing from README.md")
 # The menu at the top moves inside this page; every other link goes to the organisation.
 text = (ORG / "profile" / "README.md").read_text(encoding="utf-8").replace("https://github.com/MrAurevo#user-content-", PAGE)
-text = replace_once(text, ">Self-hosted</a></b>", f'>Self-hosted</a> · <a href="{PAGE}private">Private</a></b>')
+button = tree.menu_button(OUT, "private", "Private", PAGE + "private").replace("/assets/tree/tree/", "/assets/tree/")
+text = replace_once(text, "</p>\n<!-- /menu -->", button + "</p>\n<!-- /menu -->")
 text = replace_once(text, END, END + "\n\n" + private_sections())
 README.write_text(text.rstrip() + "\n\n" + MARK + own[1], encoding="utf-8", newline="\n")
 print("README.md updated")
