@@ -1,9 +1,9 @@
-"""Copy the profile of the MrAurevo organisation into this README, and add the Android and private projects.
+"""Copy the profile of the MrAurevo organisation into this README, and add the private projects.
 
 Everything above <!-- own --> is written by this script: do not edit it here.
 - The organisation's part comes from ../MrAurevo-profile/profile/README.md. Its pictures and version numbers
   are served by the organisation, so they update by themselves.
-- Android and Private come from private.json (pictures in assets/tree/), drawn like the organisation's tree.
+- The Private section comes from private.json (pictures in assets/tree/), drawn like the organisation's tree.
 What is below <!-- own --> stays (the donation section: installed apps link to #user-content-support).
 After a change in the organisation's profile or in private.json: python scripts/from_org.py
 """
@@ -71,7 +71,7 @@ if len(own) != 2:
     raise SystemExit(f"{MARK} is missing from README.md")
 # The menu at the top moves inside this page; every other link goes to the organisation.
 text = (ORG / "profile" / "README.md").read_text(encoding="utf-8").replace("https://github.com/MrAurevo#user-content-", PAGE)
-text = replace_once(text, ">Self-hosted</a></b>", f'>Self-hosted</a> · <a href="{PAGE}android">Android</a> · <a href="{PAGE}private">Private</a></b>')
+text = replace_once(text, ">Self-hosted</a></b>", f'>Self-hosted</a> · <a href="{PAGE}private">Private</a></b>')
 text = replace_once(text, END, END + "\n\n" + private_sections())
 README.write_text(text.rstrip() + "\n\n" + MARK + own[1], encoding="utf-8", newline="\n")
 print("README.md updated")

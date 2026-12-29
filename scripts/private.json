@@ -1,20 +1,18 @@
 [
- {"id": "android", "title": "Android", "summary": "All 6 apps, private for now", "folders": [
-  {"name": "apps", "apps": [
-   {"repo": "vault-app", "name": "VaultApp", "text": "offline AES vault", "emoji": "🗄️", "icon": "vault"},
-   {"repo": "Dashboard-Android", "name": "Dashboard", "text": "your phone at a glance, live", "emoji": "📊", "icon": "dashboard"},
-   {"repo": "triade", "name": "Triade", "text": "peer-to-peer messenger (Tor)", "emoji": "💬"}]},
-  {"name": "view", "apps": [
-   {"repo": "CryptoView-Android", "name": "CryptoView", "text": "Android port of CryptoView", "emoji": "🪙", "icon": "cryptoview"},
-   {"repo": "GamingView-Android", "name": "GamingView", "text": "Android port of GamingView", "emoji": "📰", "icon": "gamingview"},
-   {"repo": "PluriView-Android", "name": "PluriView", "text": "Android port of PluriView", "emoji": "🗞️", "icon": "pluriview"}]}]},
- {"id": "private", "title": "Private", "summary": "All 5 private projects", "folders": [
+ {"id": "private", "title": "Private", "summary": "All 11 private projects", "folders": [
   {"name": "windows", "apps": [
    {"repo": "AchievoX", "name": "AchievoX", "text": "personal Steam achievement manager", "emoji": "🏆"},
    {"repo": "FrameScope", "name": "FrameScope", "text": "game performance analyzer (PresentMon/ETW)", "emoji": "🎞️"},
    {"repo": "BlackBox", "name": "BlackBox", "text": "flight recorder: what changed before a crash", "emoji": "📼"}]},
   {"name": "linux", "apps": [
    {"repo": "LocalCrypt-Linux", "name": "LocalCrypt", "text": "encode, encrypt, vault (AES-256-GCM)", "emoji": "🔐", "icon": "localcrypt"}]},
+  {"name": "android", "apps": [
+   {"repo": "vault-app", "name": "VaultApp", "text": "offline AES vault", "emoji": "🗄️", "icon": "vault"},
+   {"repo": "Dashboard-Android", "name": "Dashboard", "text": "your phone at a glance, live", "emoji": "📊", "icon": "dashboard"},
+   {"repo": "triade", "name": "Triade", "text": "peer-to-peer messenger (Tor)", "emoji": "💬"},
+   {"repo": "CryptoView-Android", "name": "CryptoView", "text": "Android port of CryptoView", "emoji": "🪙", "icon": "cryptoview"},
+   {"repo": "GamingView-Android", "name": "GamingView", "text": "Android port of GamingView", "emoji": "📰", "icon": "gamingview"},
+   {"repo": "PluriView-Android", "name": "PluriView", "text": "Android port of PluriView", "emoji": "🗞️", "icon": "pluriview"}]},
   {"name": "web", "apps": [
    {"repo": "Game-Lounge", "name": "Game Lounge", "text": "web game hub, 28 games", "emoji": "🎮"}]}]}
 ]
